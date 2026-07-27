@@ -1,31 +1,64 @@
 [
   {
     "id": "mod-system-design-basic-exam-1",
-    "slug": "final-exam",
-    "title": "系统设计与架构基础 核心期末综合自测",
-    "summary": "全面检验您对 系统设计与架构基础 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "系统设计 基础入门测验",
+    "summary": "覆盖可用性指标、缓存三大问题、读写分离、削峰填谷与可观测性三大支柱等基础概念，适合初学者摸底自测。",
     "difficulty": "easy",
     "questionIds": [
       "mod-system-design-basic-q-1",
       "mod-system-design-basic-q-2",
       "mod-system-design-basic-q-3",
       "mod-system-design-basic-q-4",
-      "mod-system-design-basic-q-5",
-      "mod-system-design-basic-q-6"
+      "mod-system-design-basic-q-6",
+      "mod-system-design-basic-q-13",
+      "mod-system-design-basic-q-19",
+      "mod-system-design-basic-q-20"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 15,
     "passingScore": 60
   },
   {
     "id": "mod-system-design-basic-exam-2",
-    "slug": "basic-exam",
-    "title": "系统设计与架构基础 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "系统设计 进阶强化训练",
+    "summary": "聚焦限流算法、CAP 理论、缓存一致性、一致性哈希、雪花算法、短链接设计与容量估算，强化中级设计能力。",
+    "difficulty": "medium",
     "questionIds": [
-      "mod-system-design-basic-q-1",
-      "mod-system-design-basic-q-2",
-      "mod-system-design-basic-q-3"
+      "mod-system-design-basic-q-5",
+      "mod-system-design-basic-q-7",
+      "mod-system-design-basic-q-8",
+      "mod-system-design-basic-q-10",
+      "mod-system-design-basic-q-11",
+      "mod-system-design-basic-q-12",
+      "mod-system-design-basic-q-15",
+      "mod-system-design-basic-q-16",
+      "mod-system-design-basic-q-21",
+      "mod-system-design-basic-q-22",
+      "mod-system-design-basic-q-23"
+    ],
+    "timeLimitMinutes": 25,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-system-design-basic-exam-3",
+    "slug": "comprehensive-exam",
+    "title": "系统设计 综合模拟考试",
+    "summary": "从秒杀架构、分片键选择、索引优化到 BASE 最终一致性与幂等设计的全范围模拟卷，混合单选、多选、判断与简答。",
+    "difficulty": "hard",
+    "questionIds": [
+      "mod-system-design-basic-q-5",
+      "mod-system-design-basic-q-7",
+      "mod-system-design-basic-q-8",
+      "mod-system-design-basic-q-9",
+      "mod-system-design-basic-q-14",
+      "mod-system-design-basic-q-16",
+      "mod-system-design-basic-q-17",
+      "mod-system-design-basic-q-18",
+      "mod-system-design-basic-q-21",
+      "mod-system-design-basic-q-22",
+      "mod-system-design-basic-q-23",
+      "mod-system-design-basic-q-24"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60
