@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "系统设计与架构基础",
+  "name": "OpenSkill Galaxy — 系统设计与架构基础",
+  "description": "面向后端全栈架构入门和系统设计面试学习者的高并发高可用缓存数据库扩展消息队列限流熔断幂等一致性可观测性与系统设计案例训练。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-system-design-basic/",
+  "scope": "/module-system-design-basic/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

@@ -29,13 +29,19 @@
       "SysDesign"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-system-design-basic-q-6",
+      "mod-system-design-basic-q-14"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "高并发",
     "summary": "大量请求处理",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-system-design-basic-q-6",
+      "mod-system-design-basic-q-14"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 高并发\n\n大量请求处理",
@@ -50,13 +56,19 @@
       "SysDesign"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-system-design-basic-q-1",
+      "mod-system-design-basic-q-15"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "高可用",
     "summary": "服务持续运行",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-system-design-basic-q-1",
+      "mod-system-design-basic-q-15"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 高可用\n\n服务持续运行",
@@ -71,13 +83,17 @@
       "SysDesign"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-system-design-basic-q-11"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "负载均衡",
     "summary": "流量分发",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-system-design-basic-q-11"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 负载均衡\n\n流量分发",
@@ -92,13 +108,21 @@
       "SysDesign"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-system-design-basic-q-2",
+      "mod-system-design-basic-q-3",
+      "mod-system-design-basic-q-20"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "缓存",
     "summary": "加速访问",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-system-design-basic-q-2",
+      "mod-system-design-basic-q-3",
+      "mod-system-design-basic-q-20"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 缓存\n\n加速访问",
@@ -113,13 +137,17 @@
       "SysDesign"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-system-design-basic-q-4"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "读写分离",
     "summary": "数据库扩展",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-system-design-basic-q-4"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 读写分离\n\n数据库扩展",
@@ -134,13 +162,17 @@
       "SysDesign"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-system-design-basic-q-9"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "分库分表",
     "summary": "数据分片",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-system-design-basic-q-9"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 分库分表\n\n数据分片",
@@ -155,13 +187,17 @@
       "SysDesign"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-system-design-basic-q-5"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "限流",
     "summary": "流量控制",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-system-design-basic-q-5"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 限流\n\n流量控制",
@@ -218,13 +254,19 @@
       "SysDesign"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-system-design-basic-q-16",
+      "mod-system-design-basic-q-24"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "幂等",
     "summary": "重复处理",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-system-design-basic-q-16",
+      "mod-system-design-basic-q-24"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 幂等\n\n重复处理",
@@ -239,13 +281,17 @@
       "SysDesign"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-system-design-basic-q-18"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "分布式事务",
     "summary": "跨节点事务",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-system-design-basic-q-18"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 分布式事务\n\n跨节点事务",
@@ -260,13 +306,17 @@
       "SysDesign"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-system-design-basic-q-13"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "可观测性",
     "summary": "系统可见性",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-system-design-basic-q-13"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 可观测性\n\n系统可见性",
@@ -281,13 +331,17 @@
       "SysDesign"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-system-design-basic-q-22"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "QPS",
     "summary": "每秒查询",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-system-design-basic-q-22"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# QPS\n\n每秒查询",
@@ -302,13 +356,17 @@
       "SysDesign"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-system-design-basic-q-7"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "CAP",
     "summary": "分布式理论",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-system-design-basic-q-7"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CAP\n\n分布式理论",
@@ -333,7 +391,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念16\n\nSD概念",
-    "slug": "sd概念16"
+    "slug": "sd概念16",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0017",
@@ -354,7 +413,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念17\n\nSD概念",
-    "slug": "sd概念17"
+    "slug": "sd概念17",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0018",
@@ -375,7 +435,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念18\n\nSD概念",
-    "slug": "sd概念18"
+    "slug": "sd概念18",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0019",
@@ -396,7 +457,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念19\n\nSD概念",
-    "slug": "sd概念19"
+    "slug": "sd概念19",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0020",
@@ -417,7 +479,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念20\n\nSD概念",
-    "slug": "sd概念20"
+    "slug": "sd概念20",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0021",
@@ -438,7 +501,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念21\n\nSD概念",
-    "slug": "sd概念21"
+    "slug": "sd概念21",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0022",
@@ -459,7 +523,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念22\n\nSD概念",
-    "slug": "sd概念22"
+    "slug": "sd概念22",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0023",
@@ -480,7 +545,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念23\n\nSD概念",
-    "slug": "sd概念23"
+    "slug": "sd概念23",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0024",
@@ -501,7 +567,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念24\n\nSD概念",
-    "slug": "sd概念24"
+    "slug": "sd概念24",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0025",
@@ -522,7 +589,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念25\n\nSD概念",
-    "slug": "sd概念25"
+    "slug": "sd概念25",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0026",
@@ -543,7 +611,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念26\n\nSD概念",
-    "slug": "sd概念26"
+    "slug": "sd概念26",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0027",
@@ -564,7 +633,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念27\n\nSD概念",
-    "slug": "sd概念27"
+    "slug": "sd概念27",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0028",
@@ -585,7 +655,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念28\n\nSD概念",
-    "slug": "sd概念28"
+    "slug": "sd概念28",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0029",
@@ -606,7 +677,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念29\n\nSD概念",
-    "slug": "sd概念29"
+    "slug": "sd概念29",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0030",
@@ -627,7 +699,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念30\n\nSD概念",
-    "slug": "sd概念30"
+    "slug": "sd概念30",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0031",
@@ -648,7 +721,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念31\n\nSD概念",
-    "slug": "sd概念31"
+    "slug": "sd概念31",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0032",
@@ -669,7 +743,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念32\n\nSD概念",
-    "slug": "sd概念32"
+    "slug": "sd概念32",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0033",
@@ -690,7 +765,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念33\n\nSD概念",
-    "slug": "sd概念33"
+    "slug": "sd概念33",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0034",
@@ -711,7 +787,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念34\n\nSD概念",
-    "slug": "sd概念34"
+    "slug": "sd概念34",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0035",
@@ -732,7 +809,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念35\n\nSD概念",
-    "slug": "sd概念35"
+    "slug": "sd概念35",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0036",
@@ -753,7 +831,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念36\n\nSD概念",
-    "slug": "sd概念36"
+    "slug": "sd概念36",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0037",
@@ -774,7 +853,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念37\n\nSD概念",
-    "slug": "sd概念37"
+    "slug": "sd概念37",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0038",
@@ -795,7 +875,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念38\n\nSD概念",
-    "slug": "sd概念38"
+    "slug": "sd概念38",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0039",
@@ -816,7 +897,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念39\n\nSD概念",
-    "slug": "sd概念39"
+    "slug": "sd概念39",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0040",
@@ -837,7 +919,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念40\n\nSD概念",
-    "slug": "sd概念40"
+    "slug": "sd概念40",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0041",
@@ -858,7 +941,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念41\n\nSD概念",
-    "slug": "sd概念41"
+    "slug": "sd概念41",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0042",
@@ -879,7 +963,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念42\n\nSD概念",
-    "slug": "sd概念42"
+    "slug": "sd概念42",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0043",
@@ -900,7 +985,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念43\n\nSD概念",
-    "slug": "sd概念43"
+    "slug": "sd概念43",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0044",
@@ -921,7 +1007,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念44\n\nSD概念",
-    "slug": "sd概念44"
+    "slug": "sd概念44",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0045",
@@ -942,7 +1029,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念45\n\nSD概念",
-    "slug": "sd概念45"
+    "slug": "sd概念45",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0046",
@@ -963,7 +1051,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念46\n\nSD概念",
-    "slug": "sd概念46"
+    "slug": "sd概念46",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0047",
@@ -984,7 +1073,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念47\n\nSD概念",
-    "slug": "sd概念47"
+    "slug": "sd概念47",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0048",
@@ -1005,7 +1095,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念48\n\nSD概念",
-    "slug": "sd概念48"
+    "slug": "sd概念48",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0049",
@@ -1026,7 +1117,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念49\n\nSD概念",
-    "slug": "sd概念49"
+    "slug": "sd概念49",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0050",
@@ -1047,7 +1139,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念50\n\nSD概念",
-    "slug": "sd概念50"
+    "slug": "sd概念50",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0051",
@@ -1068,7 +1161,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念51\n\nSD概念",
-    "slug": "sd概念51"
+    "slug": "sd概念51",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0052",
@@ -1089,7 +1183,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念52\n\nSD概念",
-    "slug": "sd概念52"
+    "slug": "sd概念52",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0053",
@@ -1110,7 +1205,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念53\n\nSD概念",
-    "slug": "sd概念53"
+    "slug": "sd概念53",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0054",
@@ -1131,7 +1227,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念54\n\nSD概念",
-    "slug": "sd概念54"
+    "slug": "sd概念54",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0055",
@@ -1152,7 +1249,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念55\n\nSD概念",
-    "slug": "sd概念55"
+    "slug": "sd概念55",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0056",
@@ -1173,7 +1271,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念56\n\nSD概念",
-    "slug": "sd概念56"
+    "slug": "sd概念56",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0057",
@@ -1194,7 +1293,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念57\n\nSD概念",
-    "slug": "sd概念57"
+    "slug": "sd概念57",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0058",
@@ -1215,7 +1315,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念58\n\nSD概念",
-    "slug": "sd概念58"
+    "slug": "sd概念58",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0059",
@@ -1236,7 +1337,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念59\n\nSD概念",
-    "slug": "sd概念59"
+    "slug": "sd概念59",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0060",
@@ -1257,7 +1359,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念60\n\nSD概念",
-    "slug": "sd概念60"
+    "slug": "sd概念60",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0061",
@@ -1278,7 +1381,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念61\n\nSD概念",
-    "slug": "sd概念61"
+    "slug": "sd概念61",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0062",
@@ -1299,7 +1403,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念62\n\nSD概念",
-    "slug": "sd概念62"
+    "slug": "sd概念62",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0063",
@@ -1320,7 +1425,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念63\n\nSD概念",
-    "slug": "sd概念63"
+    "slug": "sd概念63",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0064",
@@ -1341,7 +1447,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念64\n\nSD概念",
-    "slug": "sd概念64"
+    "slug": "sd概念64",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0065",
@@ -1362,7 +1469,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念65\n\nSD概念",
-    "slug": "sd概念65"
+    "slug": "sd概念65",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0066",
@@ -1383,7 +1491,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念66\n\nSD概念",
-    "slug": "sd概念66"
+    "slug": "sd概念66",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0067",
@@ -1404,7 +1513,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念67\n\nSD概念",
-    "slug": "sd概念67"
+    "slug": "sd概念67",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0068",
@@ -1425,7 +1535,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念68\n\nSD概念",
-    "slug": "sd概念68"
+    "slug": "sd概念68",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0069",
@@ -1446,7 +1557,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念69\n\nSD概念",
-    "slug": "sd概念69"
+    "slug": "sd概念69",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0070",
@@ -1467,7 +1579,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念70\n\nSD概念",
-    "slug": "sd概念70"
+    "slug": "sd概念70",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0071",
@@ -1488,7 +1601,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念71\n\nSD概念",
-    "slug": "sd概念71"
+    "slug": "sd概念71",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0072",
@@ -1509,7 +1623,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念72\n\nSD概念",
-    "slug": "sd概念72"
+    "slug": "sd概念72",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0073",
@@ -1530,7 +1645,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念73\n\nSD概念",
-    "slug": "sd概念73"
+    "slug": "sd概念73",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0074",
@@ -1551,7 +1667,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念74\n\nSD概念",
-    "slug": "sd概念74"
+    "slug": "sd概念74",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0075",
@@ -1572,7 +1689,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念75\n\nSD概念",
-    "slug": "sd概念75"
+    "slug": "sd概念75",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0076",
@@ -1593,7 +1711,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念76\n\nSD概念",
-    "slug": "sd概念76"
+    "slug": "sd概念76",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0077",
@@ -1614,7 +1733,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念77\n\nSD概念",
-    "slug": "sd概念77"
+    "slug": "sd概念77",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0078",
@@ -1635,7 +1755,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念78\n\nSD概念",
-    "slug": "sd概念78"
+    "slug": "sd概念78",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0079",
@@ -1656,7 +1777,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念79\n\nSD概念",
-    "slug": "sd概念79"
+    "slug": "sd概念79",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0080",
@@ -1677,7 +1799,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念80\n\nSD概念",
-    "slug": "sd概念80"
+    "slug": "sd概念80",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0081",
@@ -1698,7 +1821,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念81\n\nSD概念",
-    "slug": "sd概念81"
+    "slug": "sd概念81",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0082",
@@ -1719,7 +1843,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念82\n\nSD概念",
-    "slug": "sd概念82"
+    "slug": "sd概念82",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0083",
@@ -1740,7 +1865,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念83\n\nSD概念",
-    "slug": "sd概念83"
+    "slug": "sd概念83",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0084",
@@ -1761,7 +1887,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念84\n\nSD概念",
-    "slug": "sd概念84"
+    "slug": "sd概念84",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0085",
@@ -1782,7 +1909,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念85\n\nSD概念",
-    "slug": "sd概念85"
+    "slug": "sd概念85",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0086",
@@ -1803,7 +1931,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念86\n\nSD概念",
-    "slug": "sd概念86"
+    "slug": "sd概念86",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0087",
@@ -1824,7 +1953,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念87\n\nSD概念",
-    "slug": "sd概念87"
+    "slug": "sd概念87",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0088",
@@ -1845,7 +1975,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念88\n\nSD概念",
-    "slug": "sd概念88"
+    "slug": "sd概念88",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0089",
@@ -1866,7 +1997,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念89\n\nSD概念",
-    "slug": "sd概念89"
+    "slug": "sd概念89",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0090",
@@ -1887,7 +2019,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念90\n\nSD概念",
-    "slug": "sd概念90"
+    "slug": "sd概念90",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0091",
@@ -1908,7 +2041,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念91\n\nSD概念",
-    "slug": "sd概念91"
+    "slug": "sd概念91",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0092",
@@ -1929,7 +2063,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念92\n\nSD概念",
-    "slug": "sd概念92"
+    "slug": "sd概念92",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0093",
@@ -1950,7 +2085,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念93\n\nSD概念",
-    "slug": "sd概念93"
+    "slug": "sd概念93",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0094",
@@ -1971,7 +2107,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念94\n\nSD概念",
-    "slug": "sd概念94"
+    "slug": "sd概念94",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0095",
@@ -1992,7 +2129,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念95\n\nSD概念",
-    "slug": "sd概念95"
+    "slug": "sd概念95",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0096",
@@ -2013,7 +2151,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念96\n\nSD概念",
-    "slug": "sd概念96"
+    "slug": "sd概念96",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0097",
@@ -2034,7 +2173,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念97\n\nSD概念",
-    "slug": "sd概念97"
+    "slug": "sd概念97",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0098",
@@ -2055,7 +2195,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念98\n\nSD概念",
-    "slug": "sd概念98"
+    "slug": "sd概念98",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0099",
@@ -2076,7 +2217,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念99\n\nSD概念",
-    "slug": "sd概念99"
+    "slug": "sd概念99",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0100",
@@ -2097,7 +2239,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念100\n\nSD概念",
-    "slug": "sd概念100"
+    "slug": "sd概念100",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0101",
@@ -2118,7 +2261,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念101\n\nSD概念",
-    "slug": "sd概念101"
+    "slug": "sd概念101",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0102",
@@ -2139,7 +2283,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念102\n\nSD概念",
-    "slug": "sd概念102"
+    "slug": "sd概念102",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0103",
@@ -2160,7 +2305,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念103\n\nSD概念",
-    "slug": "sd概念103"
+    "slug": "sd概念103",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0104",
@@ -2181,7 +2327,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念104\n\nSD概念",
-    "slug": "sd概念104"
+    "slug": "sd概念104",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0105",
@@ -2202,7 +2349,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念105\n\nSD概念",
-    "slug": "sd概念105"
+    "slug": "sd概念105",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0106",
@@ -2223,7 +2371,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念106\n\nSD概念",
-    "slug": "sd概念106"
+    "slug": "sd概念106",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0107",
@@ -2244,7 +2393,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念107\n\nSD概念",
-    "slug": "sd概念107"
+    "slug": "sd概念107",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0108",
@@ -2265,7 +2415,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念108\n\nSD概念",
-    "slug": "sd概念108"
+    "slug": "sd概念108",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0109",
@@ -2286,7 +2437,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念109\n\nSD概念",
-    "slug": "sd概念109"
+    "slug": "sd概念109",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0110",
@@ -2307,7 +2459,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念110\n\nSD概念",
-    "slug": "sd概念110"
+    "slug": "sd概念110",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0111",
@@ -2328,7 +2481,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念111\n\nSD概念",
-    "slug": "sd概念111"
+    "slug": "sd概念111",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0112",
@@ -2349,7 +2503,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念112\n\nSD概念",
-    "slug": "sd概念112"
+    "slug": "sd概念112",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0113",
@@ -2370,7 +2525,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念113\n\nSD概念",
-    "slug": "sd概念113"
+    "slug": "sd概念113",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0114",
@@ -2391,7 +2547,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念114\n\nSD概念",
-    "slug": "sd概念114"
+    "slug": "sd概念114",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0115",
@@ -2412,7 +2569,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念115\n\nSD概念",
-    "slug": "sd概念115"
+    "slug": "sd概念115",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0116",
@@ -2433,7 +2591,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念116\n\nSD概念",
-    "slug": "sd概念116"
+    "slug": "sd概念116",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0117",
@@ -2454,7 +2613,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念117\n\nSD概念",
-    "slug": "sd概念117"
+    "slug": "sd概念117",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0118",
@@ -2475,7 +2635,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念118\n\nSD概念",
-    "slug": "sd概念118"
+    "slug": "sd概念118",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0119",
@@ -2496,7 +2657,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念119\n\nSD概念",
-    "slug": "sd概念119"
+    "slug": "sd概念119",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0120",
@@ -2517,7 +2679,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念120\n\nSD概念",
-    "slug": "sd概念120"
+    "slug": "sd概念120",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0121",
@@ -2538,7 +2701,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念121\n\nSD概念",
-    "slug": "sd概念121"
+    "slug": "sd概念121",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0122",
@@ -2559,7 +2723,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念122\n\nSD概念",
-    "slug": "sd概念122"
+    "slug": "sd概念122",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0123",
@@ -2580,7 +2745,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念123\n\nSD概念",
-    "slug": "sd概念123"
+    "slug": "sd概念123",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0124",
@@ -2601,7 +2767,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念124\n\nSD概念",
-    "slug": "sd概念124"
+    "slug": "sd概念124",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0125",
@@ -2622,7 +2789,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念125\n\nSD概念",
-    "slug": "sd概念125"
+    "slug": "sd概念125",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0126",
@@ -2643,7 +2811,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念126\n\nSD概念",
-    "slug": "sd概念126"
+    "slug": "sd概念126",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0127",
@@ -2664,7 +2833,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念127\n\nSD概念",
-    "slug": "sd概念127"
+    "slug": "sd概念127",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0128",
@@ -2685,7 +2855,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念128\n\nSD概念",
-    "slug": "sd概念128"
+    "slug": "sd概念128",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0129",
@@ -2706,7 +2877,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念129\n\nSD概念",
-    "slug": "sd概念129"
+    "slug": "sd概念129",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0130",
@@ -2727,7 +2899,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念130\n\nSD概念",
-    "slug": "sd概念130"
+    "slug": "sd概念130",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0131",
@@ -2748,7 +2921,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念131\n\nSD概念",
-    "slug": "sd概念131"
+    "slug": "sd概念131",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0132",
@@ -2769,7 +2943,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念132\n\nSD概念",
-    "slug": "sd概念132"
+    "slug": "sd概念132",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0133",
@@ -2790,7 +2965,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念133\n\nSD概念",
-    "slug": "sd概念133"
+    "slug": "sd概念133",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0134",
@@ -2811,7 +2987,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念134\n\nSD概念",
-    "slug": "sd概念134"
+    "slug": "sd概念134",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0135",
@@ -2832,7 +3009,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念135\n\nSD概念",
-    "slug": "sd概念135"
+    "slug": "sd概念135",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0136",
@@ -2853,7 +3031,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念136\n\nSD概念",
-    "slug": "sd概念136"
+    "slug": "sd概念136",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0137",
@@ -2874,7 +3053,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念137\n\nSD概念",
-    "slug": "sd概念137"
+    "slug": "sd概念137",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0138",
@@ -2895,7 +3075,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念138\n\nSD概念",
-    "slug": "sd概念138"
+    "slug": "sd概念138",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0139",
@@ -2916,7 +3097,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念139\n\nSD概念",
-    "slug": "sd概念139"
+    "slug": "sd概念139",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0140",
@@ -2937,7 +3119,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念140\n\nSD概念",
-    "slug": "sd概念140"
+    "slug": "sd概念140",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0141",
@@ -2958,7 +3141,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念141\n\nSD概念",
-    "slug": "sd概念141"
+    "slug": "sd概念141",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0142",
@@ -2979,7 +3163,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念142\n\nSD概念",
-    "slug": "sd概念142"
+    "slug": "sd概念142",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0143",
@@ -3000,7 +3185,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念143\n\nSD概念",
-    "slug": "sd概念143"
+    "slug": "sd概念143",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0144",
@@ -3021,7 +3207,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念144\n\nSD概念",
-    "slug": "sd概念144"
+    "slug": "sd概念144",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0145",
@@ -3042,7 +3229,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念145\n\nSD概念",
-    "slug": "sd概念145"
+    "slug": "sd概念145",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0146",
@@ -3063,7 +3251,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念146\n\nSD概念",
-    "slug": "sd概念146"
+    "slug": "sd概念146",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0147",
@@ -3084,7 +3273,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念147\n\nSD概念",
-    "slug": "sd概念147"
+    "slug": "sd概念147",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0148",
@@ -3105,7 +3295,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念148\n\nSD概念",
-    "slug": "sd概念148"
+    "slug": "sd概念148",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0149",
@@ -3126,7 +3317,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念149\n\nSD概念",
-    "slug": "sd概念149"
+    "slug": "sd概念149",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0150",
@@ -3147,7 +3339,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念150\n\nSD概念",
-    "slug": "sd概念150"
+    "slug": "sd概念150",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0151",
@@ -3168,7 +3361,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念151\n\nSD概念",
-    "slug": "sd概念151"
+    "slug": "sd概念151",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0152",
@@ -3189,7 +3383,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念152\n\nSD概念",
-    "slug": "sd概念152"
+    "slug": "sd概念152",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0153",
@@ -3210,7 +3405,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念153\n\nSD概念",
-    "slug": "sd概念153"
+    "slug": "sd概念153",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0154",
@@ -3231,7 +3427,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念154\n\nSD概念",
-    "slug": "sd概念154"
+    "slug": "sd概念154",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0155",
@@ -3252,7 +3449,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念155\n\nSD概念",
-    "slug": "sd概念155"
+    "slug": "sd概念155",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0156",
@@ -3273,7 +3471,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念156\n\nSD概念",
-    "slug": "sd概念156"
+    "slug": "sd概念156",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0157",
@@ -3294,7 +3493,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念157\n\nSD概念",
-    "slug": "sd概念157"
+    "slug": "sd概念157",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0158",
@@ -3315,7 +3515,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念158\n\nSD概念",
-    "slug": "sd概念158"
+    "slug": "sd概念158",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0159",
@@ -3336,7 +3537,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念159\n\nSD概念",
-    "slug": "sd概念159"
+    "slug": "sd概念159",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0160",
@@ -3357,7 +3559,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念160\n\nSD概念",
-    "slug": "sd概念160"
+    "slug": "sd概念160",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0161",
@@ -3378,7 +3581,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念161\n\nSD概念",
-    "slug": "sd概念161"
+    "slug": "sd概念161",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0162",
@@ -3399,7 +3603,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念162\n\nSD概念",
-    "slug": "sd概念162"
+    "slug": "sd概念162",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0163",
@@ -3420,7 +3625,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念163\n\nSD概念",
-    "slug": "sd概念163"
+    "slug": "sd概念163",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0164",
@@ -3441,7 +3647,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念164\n\nSD概念",
-    "slug": "sd概念164"
+    "slug": "sd概念164",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0165",
@@ -3462,7 +3669,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念165\n\nSD概念",
-    "slug": "sd概念165"
+    "slug": "sd概念165",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0166",
@@ -3483,7 +3691,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念166\n\nSD概念",
-    "slug": "sd概念166"
+    "slug": "sd概念166",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0167",
@@ -3504,7 +3713,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念167\n\nSD概念",
-    "slug": "sd概念167"
+    "slug": "sd概念167",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0168",
@@ -3525,7 +3735,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念168\n\nSD概念",
-    "slug": "sd概念168"
+    "slug": "sd概念168",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0169",
@@ -3546,7 +3757,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念169\n\nSD概念",
-    "slug": "sd概念169"
+    "slug": "sd概念169",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0170",
@@ -3567,7 +3779,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念170\n\nSD概念",
-    "slug": "sd概念170"
+    "slug": "sd概念170",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0171",
@@ -3588,7 +3801,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念171\n\nSD概念",
-    "slug": "sd概念171"
+    "slug": "sd概念171",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0172",
@@ -3609,7 +3823,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念172\n\nSD概念",
-    "slug": "sd概念172"
+    "slug": "sd概念172",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0173",
@@ -3630,7 +3845,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念173\n\nSD概念",
-    "slug": "sd概念173"
+    "slug": "sd概念173",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0174",
@@ -3651,7 +3867,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念174\n\nSD概念",
-    "slug": "sd概念174"
+    "slug": "sd概念174",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0175",
@@ -3672,7 +3889,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念175\n\nSD概念",
-    "slug": "sd概念175"
+    "slug": "sd概念175",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0176",
@@ -3693,7 +3911,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念176\n\nSD概念",
-    "slug": "sd概念176"
+    "slug": "sd概念176",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0177",
@@ -3714,7 +3933,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念177\n\nSD概念",
-    "slug": "sd概念177"
+    "slug": "sd概念177",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0178",
@@ -3735,7 +3955,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念178\n\nSD概念",
-    "slug": "sd概念178"
+    "slug": "sd概念178",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0179",
@@ -3756,7 +3977,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念179\n\nSD概念",
-    "slug": "sd概念179"
+    "slug": "sd概念179",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0180",
@@ -3777,7 +3999,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念180\n\nSD概念",
-    "slug": "sd概念180"
+    "slug": "sd概念180",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0181",
@@ -3798,7 +4021,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念181\n\nSD概念",
-    "slug": "sd概念181"
+    "slug": "sd概念181",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0182",
@@ -3819,7 +4043,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念182\n\nSD概念",
-    "slug": "sd概念182"
+    "slug": "sd概念182",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0183",
@@ -3840,7 +4065,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念183\n\nSD概念",
-    "slug": "sd概念183"
+    "slug": "sd概念183",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0184",
@@ -3861,7 +4087,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念184\n\nSD概念",
-    "slug": "sd概念184"
+    "slug": "sd概念184",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0185",
@@ -3882,7 +4109,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念185\n\nSD概念",
-    "slug": "sd概念185"
+    "slug": "sd概念185",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0186",
@@ -3903,7 +4131,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念186\n\nSD概念",
-    "slug": "sd概念186"
+    "slug": "sd概念186",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0187",
@@ -3924,7 +4153,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念187\n\nSD概念",
-    "slug": "sd概念187"
+    "slug": "sd概念187",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0188",
@@ -3945,7 +4175,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念188\n\nSD概念",
-    "slug": "sd概念188"
+    "slug": "sd概念188",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0189",
@@ -3966,7 +4197,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念189\n\nSD概念",
-    "slug": "sd概念189"
+    "slug": "sd概念189",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0190",
@@ -3987,7 +4219,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念190\n\nSD概念",
-    "slug": "sd概念190"
+    "slug": "sd概念190",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0191",
@@ -4008,7 +4241,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念191\n\nSD概念",
-    "slug": "sd概念191"
+    "slug": "sd概念191",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0192",
@@ -4029,7 +4263,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念192\n\nSD概念",
-    "slug": "sd概念192"
+    "slug": "sd概念192",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0193",
@@ -4050,7 +4285,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念193\n\nSD概念",
-    "slug": "sd概念193"
+    "slug": "sd概念193",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0194",
@@ -4071,7 +4307,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念194\n\nSD概念",
-    "slug": "sd概念194"
+    "slug": "sd概念194",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0195",
@@ -4092,7 +4329,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念195\n\nSD概念",
-    "slug": "sd概念195"
+    "slug": "sd概念195",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0196",
@@ -4113,7 +4351,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念196\n\nSD概念",
-    "slug": "sd概念196"
+    "slug": "sd概念196",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0197",
@@ -4134,7 +4373,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念197\n\nSD概念",
-    "slug": "sd概念197"
+    "slug": "sd概念197",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0198",
@@ -4155,7 +4395,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念198\n\nSD概念",
-    "slug": "sd概念198"
+    "slug": "sd概念198",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0199",
@@ -4176,7 +4417,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念199\n\nSD概念",
-    "slug": "sd概念199"
+    "slug": "sd概念199",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0200",
@@ -4197,7 +4439,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念200\n\nSD概念",
-    "slug": "sd概念200"
+    "slug": "sd概念200",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0201",
@@ -4218,7 +4461,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念201\n\nSD概念",
-    "slug": "sd概念201"
+    "slug": "sd概念201",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0202",
@@ -4239,7 +4483,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念202\n\nSD概念",
-    "slug": "sd概念202"
+    "slug": "sd概念202",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0203",
@@ -4260,7 +4505,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念203\n\nSD概念",
-    "slug": "sd概念203"
+    "slug": "sd概念203",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0204",
@@ -4281,7 +4527,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念204\n\nSD概念",
-    "slug": "sd概念204"
+    "slug": "sd概念204",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0205",
@@ -4302,7 +4549,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念205\n\nSD概念",
-    "slug": "sd概念205"
+    "slug": "sd概念205",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0206",
@@ -4323,7 +4571,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念206\n\nSD概念",
-    "slug": "sd概念206"
+    "slug": "sd概念206",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0207",
@@ -4344,7 +4593,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念207\n\nSD概念",
-    "slug": "sd概念207"
+    "slug": "sd概念207",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0208",
@@ -4365,7 +4615,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念208\n\nSD概念",
-    "slug": "sd概念208"
+    "slug": "sd概念208",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0209",
@@ -4386,7 +4637,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念209\n\nSD概念",
-    "slug": "sd概念209"
+    "slug": "sd概念209",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0210",
@@ -4407,7 +4659,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念210\n\nSD概念",
-    "slug": "sd概念210"
+    "slug": "sd概念210",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0211",
@@ -4428,7 +4681,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念211\n\nSD概念",
-    "slug": "sd概念211"
+    "slug": "sd概念211",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0212",
@@ -4449,7 +4703,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念212\n\nSD概念",
-    "slug": "sd概念212"
+    "slug": "sd概念212",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0213",
@@ -4470,7 +4725,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念213\n\nSD概念",
-    "slug": "sd概念213"
+    "slug": "sd概念213",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0214",
@@ -4491,7 +4747,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念214\n\nSD概念",
-    "slug": "sd概念214"
+    "slug": "sd概念214",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0215",
@@ -4512,7 +4769,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念215\n\nSD概念",
-    "slug": "sd概念215"
+    "slug": "sd概念215",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0216",
@@ -4533,7 +4791,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念216\n\nSD概念",
-    "slug": "sd概念216"
+    "slug": "sd概念216",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0217",
@@ -4554,7 +4813,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念217\n\nSD概念",
-    "slug": "sd概念217"
+    "slug": "sd概念217",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0218",
@@ -4575,7 +4835,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念218\n\nSD概念",
-    "slug": "sd概念218"
+    "slug": "sd概念218",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0219",
@@ -4596,7 +4857,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念219\n\nSD概念",
-    "slug": "sd概念219"
+    "slug": "sd概念219",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0220",
@@ -4617,7 +4879,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念220\n\nSD概念",
-    "slug": "sd概念220"
+    "slug": "sd概念220",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0221",
@@ -4638,7 +4901,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念221\n\nSD概念",
-    "slug": "sd概念221"
+    "slug": "sd概念221",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0222",
@@ -4659,7 +4923,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念222\n\nSD概念",
-    "slug": "sd概念222"
+    "slug": "sd概念222",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0223",
@@ -4680,7 +4945,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念223\n\nSD概念",
-    "slug": "sd概念223"
+    "slug": "sd概念223",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0224",
@@ -4701,7 +4967,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念224\n\nSD概念",
-    "slug": "sd概念224"
+    "slug": "sd概念224",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0225",
@@ -4722,7 +4989,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念225\n\nSD概念",
-    "slug": "sd概念225"
+    "slug": "sd概念225",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0226",
@@ -4743,7 +5011,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念226\n\nSD概念",
-    "slug": "sd概念226"
+    "slug": "sd概念226",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0227",
@@ -4764,7 +5033,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念227\n\nSD概念",
-    "slug": "sd概念227"
+    "slug": "sd概念227",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0228",
@@ -4785,7 +5055,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念228\n\nSD概念",
-    "slug": "sd概念228"
+    "slug": "sd概念228",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0229",
@@ -4806,7 +5077,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念229\n\nSD概念",
-    "slug": "sd概念229"
+    "slug": "sd概念229",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0230",
@@ -4827,7 +5099,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念230\n\nSD概念",
-    "slug": "sd概念230"
+    "slug": "sd概念230",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0231",
@@ -4848,7 +5121,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念231\n\nSD概念",
-    "slug": "sd概念231"
+    "slug": "sd概念231",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0232",
@@ -4869,7 +5143,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念232\n\nSD概念",
-    "slug": "sd概念232"
+    "slug": "sd概念232",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0233",
@@ -4890,7 +5165,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念233\n\nSD概念",
-    "slug": "sd概念233"
+    "slug": "sd概念233",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0234",
@@ -4911,7 +5187,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念234\n\nSD概念",
-    "slug": "sd概念234"
+    "slug": "sd概念234",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0235",
@@ -4932,7 +5209,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念235\n\nSD概念",
-    "slug": "sd概念235"
+    "slug": "sd概念235",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0236",
@@ -4953,7 +5231,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念236\n\nSD概念",
-    "slug": "sd概念236"
+    "slug": "sd概念236",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0237",
@@ -4974,7 +5253,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念237\n\nSD概念",
-    "slug": "sd概念237"
+    "slug": "sd概念237",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0238",
@@ -4995,7 +5275,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念238\n\nSD概念",
-    "slug": "sd概念238"
+    "slug": "sd概念238",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0239",
@@ -5016,7 +5297,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念239\n\nSD概念",
-    "slug": "sd概念239"
+    "slug": "sd概念239",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0240",
@@ -5037,7 +5319,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念240\n\nSD概念",
-    "slug": "sd概念240"
+    "slug": "sd概念240",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0241",
@@ -5058,7 +5341,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念241\n\nSD概念",
-    "slug": "sd概念241"
+    "slug": "sd概念241",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0242",
@@ -5079,7 +5363,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念242\n\nSD概念",
-    "slug": "sd概念242"
+    "slug": "sd概念242",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0243",
@@ -5100,7 +5385,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念243\n\nSD概念",
-    "slug": "sd概念243"
+    "slug": "sd概念243",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0244",
@@ -5121,7 +5407,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念244\n\nSD概念",
-    "slug": "sd概念244"
+    "slug": "sd概念244",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0245",
@@ -5142,7 +5429,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念245\n\nSD概念",
-    "slug": "sd概念245"
+    "slug": "sd概念245",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0246",
@@ -5163,7 +5451,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念246\n\nSD概念",
-    "slug": "sd概念246"
+    "slug": "sd概念246",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0247",
@@ -5184,7 +5473,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念247\n\nSD概念",
-    "slug": "sd概念247"
+    "slug": "sd概念247",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0248",
@@ -5205,7 +5495,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念248\n\nSD概念",
-    "slug": "sd概念248"
+    "slug": "sd概念248",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0249",
@@ -5226,7 +5517,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念249\n\nSD概念",
-    "slug": "sd概念249"
+    "slug": "sd概念249",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0250",
@@ -5247,7 +5539,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念250\n\nSD概念",
-    "slug": "sd概念250"
+    "slug": "sd概念250",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0251",
@@ -5268,7 +5561,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念251\n\nSD概念",
-    "slug": "sd概念251"
+    "slug": "sd概念251",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0252",
@@ -5289,7 +5583,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念252\n\nSD概念",
-    "slug": "sd概念252"
+    "slug": "sd概念252",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0253",
@@ -5310,7 +5605,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念253\n\nSD概念",
-    "slug": "sd概念253"
+    "slug": "sd概念253",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0254",
@@ -5331,7 +5627,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念254\n\nSD概念",
-    "slug": "sd概念254"
+    "slug": "sd概念254",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0255",
@@ -5352,7 +5649,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念255\n\nSD概念",
-    "slug": "sd概念255"
+    "slug": "sd概念255",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0256",
@@ -5373,7 +5671,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念256\n\nSD概念",
-    "slug": "sd概念256"
+    "slug": "sd概念256",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0257",
@@ -5394,7 +5693,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念257\n\nSD概念",
-    "slug": "sd概念257"
+    "slug": "sd概念257",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0258",
@@ -5415,7 +5715,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念258\n\nSD概念",
-    "slug": "sd概念258"
+    "slug": "sd概念258",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0259",
@@ -5436,7 +5737,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念259\n\nSD概念",
-    "slug": "sd概念259"
+    "slug": "sd概念259",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0260",
@@ -5457,7 +5759,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念260\n\nSD概念",
-    "slug": "sd概念260"
+    "slug": "sd概念260",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0261",
@@ -5478,7 +5781,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念261\n\nSD概念",
-    "slug": "sd概念261"
+    "slug": "sd概念261",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0262",
@@ -5499,7 +5803,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念262\n\nSD概念",
-    "slug": "sd概念262"
+    "slug": "sd概念262",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0263",
@@ -5520,7 +5825,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念263\n\nSD概念",
-    "slug": "sd概念263"
+    "slug": "sd概念263",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0264",
@@ -5541,7 +5847,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念264\n\nSD概念",
-    "slug": "sd概念264"
+    "slug": "sd概念264",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0265",
@@ -5562,7 +5869,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念265\n\nSD概念",
-    "slug": "sd概念265"
+    "slug": "sd概念265",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0266",
@@ -5583,7 +5891,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念266\n\nSD概念",
-    "slug": "sd概念266"
+    "slug": "sd概念266",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0267",
@@ -5604,7 +5913,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念267\n\nSD概念",
-    "slug": "sd概念267"
+    "slug": "sd概念267",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0268",
@@ -5625,7 +5935,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念268\n\nSD概念",
-    "slug": "sd概念268"
+    "slug": "sd概念268",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0269",
@@ -5646,7 +5957,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念269\n\nSD概念",
-    "slug": "sd概念269"
+    "slug": "sd概念269",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0270",
@@ -5667,7 +5979,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念270\n\nSD概念",
-    "slug": "sd概念270"
+    "slug": "sd概念270",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0271",
@@ -5688,7 +6001,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念271\n\nSD概念",
-    "slug": "sd概念271"
+    "slug": "sd概念271",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0272",
@@ -5709,7 +6023,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念272\n\nSD概念",
-    "slug": "sd概念272"
+    "slug": "sd概念272",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0273",
@@ -5730,7 +6045,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念273\n\nSD概念",
-    "slug": "sd概念273"
+    "slug": "sd概念273",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0274",
@@ -5751,7 +6067,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念274\n\nSD概念",
-    "slug": "sd概念274"
+    "slug": "sd概念274",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0275",
@@ -5772,7 +6089,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念275\n\nSD概念",
-    "slug": "sd概念275"
+    "slug": "sd概念275",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0276",
@@ -5793,7 +6111,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念276\n\nSD概念",
-    "slug": "sd概念276"
+    "slug": "sd概念276",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0277",
@@ -5814,7 +6133,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念277\n\nSD概念",
-    "slug": "sd概念277"
+    "slug": "sd概念277",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0278",
@@ -5835,7 +6155,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念278\n\nSD概念",
-    "slug": "sd概念278"
+    "slug": "sd概念278",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0279",
@@ -5856,7 +6177,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念279\n\nSD概念",
-    "slug": "sd概念279"
+    "slug": "sd概念279",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0280",
@@ -5877,7 +6199,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念280\n\nSD概念",
-    "slug": "sd概念280"
+    "slug": "sd概念280",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0281",
@@ -5898,7 +6221,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念281\n\nSD概念",
-    "slug": "sd概念281"
+    "slug": "sd概念281",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0282",
@@ -5919,7 +6243,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念282\n\nSD概念",
-    "slug": "sd概念282"
+    "slug": "sd概念282",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0283",
@@ -5940,7 +6265,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念283\n\nSD概念",
-    "slug": "sd概念283"
+    "slug": "sd概念283",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0284",
@@ -5961,7 +6287,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念284\n\nSD概念",
-    "slug": "sd概念284"
+    "slug": "sd概念284",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0285",
@@ -5982,7 +6309,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念285\n\nSD概念",
-    "slug": "sd概念285"
+    "slug": "sd概念285",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0286",
@@ -6003,7 +6331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念286\n\nSD概念",
-    "slug": "sd概念286"
+    "slug": "sd概念286",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0287",
@@ -6024,7 +6353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念287\n\nSD概念",
-    "slug": "sd概念287"
+    "slug": "sd概念287",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0288",
@@ -6045,7 +6375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念288\n\nSD概念",
-    "slug": "sd概念288"
+    "slug": "sd概念288",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0289",
@@ -6066,7 +6397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念289\n\nSD概念",
-    "slug": "sd概念289"
+    "slug": "sd概念289",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0290",
@@ -6087,7 +6419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念290\n\nSD概念",
-    "slug": "sd概念290"
+    "slug": "sd概念290",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0291",
@@ -6108,7 +6441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念291\n\nSD概念",
-    "slug": "sd概念291"
+    "slug": "sd概念291",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0292",
@@ -6129,7 +6463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念292\n\nSD概念",
-    "slug": "sd概念292"
+    "slug": "sd概念292",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0293",
@@ -6150,7 +6485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念293\n\nSD概念",
-    "slug": "sd概念293"
+    "slug": "sd概念293",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0294",
@@ -6171,7 +6507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念294\n\nSD概念",
-    "slug": "sd概念294"
+    "slug": "sd概念294",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0295",
@@ -6192,7 +6529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念295\n\nSD概念",
-    "slug": "sd概念295"
+    "slug": "sd概念295",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0296",
@@ -6213,7 +6551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念296\n\nSD概念",
-    "slug": "sd概念296"
+    "slug": "sd概念296",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0297",
@@ -6234,7 +6573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念297\n\nSD概念",
-    "slug": "sd概念297"
+    "slug": "sd概念297",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0298",
@@ -6255,7 +6595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念298\n\nSD概念",
-    "slug": "sd概念298"
+    "slug": "sd概念298",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0299",
@@ -6276,7 +6617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念299\n\nSD概念",
-    "slug": "sd概念299"
+    "slug": "sd概念299",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0300",
@@ -6297,7 +6639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念300\n\nSD概念",
-    "slug": "sd概念300"
+    "slug": "sd概念300",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0301",
@@ -6318,7 +6661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念301\n\nSD概念",
-    "slug": "sd概念301"
+    "slug": "sd概念301",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0302",
@@ -6339,7 +6683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念302\n\nSD概念",
-    "slug": "sd概念302"
+    "slug": "sd概念302",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0303",
@@ -6360,7 +6705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念303\n\nSD概念",
-    "slug": "sd概念303"
+    "slug": "sd概念303",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0304",
@@ -6381,7 +6727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念304\n\nSD概念",
-    "slug": "sd概念304"
+    "slug": "sd概念304",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0305",
@@ -6402,7 +6749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念305\n\nSD概念",
-    "slug": "sd概念305"
+    "slug": "sd概念305",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0306",
@@ -6423,7 +6771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念306\n\nSD概念",
-    "slug": "sd概念306"
+    "slug": "sd概念306",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0307",
@@ -6444,7 +6793,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念307\n\nSD概念",
-    "slug": "sd概念307"
+    "slug": "sd概念307",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0308",
@@ -6465,7 +6815,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念308\n\nSD概念",
-    "slug": "sd概念308"
+    "slug": "sd概念308",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0309",
@@ -6486,7 +6837,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念309\n\nSD概念",
-    "slug": "sd概念309"
+    "slug": "sd概念309",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0310",
@@ -6507,7 +6859,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念310\n\nSD概念",
-    "slug": "sd概念310"
+    "slug": "sd概念310",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0311",
@@ -6528,7 +6881,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念311\n\nSD概念",
-    "slug": "sd概念311"
+    "slug": "sd概念311",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0312",
@@ -6549,7 +6903,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念312\n\nSD概念",
-    "slug": "sd概念312"
+    "slug": "sd概念312",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0313",
@@ -6570,7 +6925,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念313\n\nSD概念",
-    "slug": "sd概念313"
+    "slug": "sd概念313",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0314",
@@ -6591,7 +6947,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念314\n\nSD概念",
-    "slug": "sd概念314"
+    "slug": "sd概念314",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0315",
@@ -6612,7 +6969,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念315\n\nSD概念",
-    "slug": "sd概念315"
+    "slug": "sd概念315",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0316",
@@ -6633,7 +6991,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念316\n\nSD概念",
-    "slug": "sd概念316"
+    "slug": "sd概念316",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0317",
@@ -6654,7 +7013,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念317\n\nSD概念",
-    "slug": "sd概念317"
+    "slug": "sd概念317",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0318",
@@ -6675,7 +7035,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念318\n\nSD概念",
-    "slug": "sd概念318"
+    "slug": "sd概念318",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0319",
@@ -6696,7 +7057,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念319\n\nSD概念",
-    "slug": "sd概念319"
+    "slug": "sd概念319",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0320",
@@ -6717,7 +7079,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念320\n\nSD概念",
-    "slug": "sd概念320"
+    "slug": "sd概念320",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0321",
@@ -6738,7 +7101,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念321\n\nSD概念",
-    "slug": "sd概念321"
+    "slug": "sd概念321",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0322",
@@ -6759,7 +7123,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念322\n\nSD概念",
-    "slug": "sd概念322"
+    "slug": "sd概念322",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0323",
@@ -6780,7 +7145,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念323\n\nSD概念",
-    "slug": "sd概念323"
+    "slug": "sd概念323",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0324",
@@ -6801,7 +7167,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念324\n\nSD概念",
-    "slug": "sd概念324"
+    "slug": "sd概念324",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0325",
@@ -6822,7 +7189,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念325\n\nSD概念",
-    "slug": "sd概念325"
+    "slug": "sd概念325",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0326",
@@ -6843,7 +7211,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念326\n\nSD概念",
-    "slug": "sd概念326"
+    "slug": "sd概念326",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0327",
@@ -6864,7 +7233,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念327\n\nSD概念",
-    "slug": "sd概念327"
+    "slug": "sd概念327",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0328",
@@ -6885,7 +7255,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念328\n\nSD概念",
-    "slug": "sd概念328"
+    "slug": "sd概念328",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0329",
@@ -6906,7 +7277,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念329\n\nSD概念",
-    "slug": "sd概念329"
+    "slug": "sd概念329",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0330",
@@ -6927,7 +7299,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念330\n\nSD概念",
-    "slug": "sd概念330"
+    "slug": "sd概念330",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0331",
@@ -6948,7 +7321,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念331\n\nSD概念",
-    "slug": "sd概念331"
+    "slug": "sd概念331",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0332",
@@ -6969,7 +7343,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念332\n\nSD概念",
-    "slug": "sd概念332"
+    "slug": "sd概念332",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0333",
@@ -6990,7 +7365,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念333\n\nSD概念",
-    "slug": "sd概念333"
+    "slug": "sd概念333",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0334",
@@ -7011,7 +7387,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念334\n\nSD概念",
-    "slug": "sd概念334"
+    "slug": "sd概念334",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0335",
@@ -7032,7 +7409,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念335\n\nSD概念",
-    "slug": "sd概念335"
+    "slug": "sd概念335",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0336",
@@ -7053,7 +7431,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念336\n\nSD概念",
-    "slug": "sd概念336"
+    "slug": "sd概念336",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0337",
@@ -7074,7 +7453,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念337\n\nSD概念",
-    "slug": "sd概念337"
+    "slug": "sd概念337",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0338",
@@ -7095,7 +7475,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念338\n\nSD概念",
-    "slug": "sd概念338"
+    "slug": "sd概念338",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0339",
@@ -7116,7 +7497,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念339\n\nSD概念",
-    "slug": "sd概念339"
+    "slug": "sd概念339",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0340",
@@ -7137,7 +7519,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念340\n\nSD概念",
-    "slug": "sd概念340"
+    "slug": "sd概念340",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0341",
@@ -7158,7 +7541,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念341\n\nSD概念",
-    "slug": "sd概念341"
+    "slug": "sd概念341",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0342",
@@ -7179,7 +7563,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念342\n\nSD概念",
-    "slug": "sd概念342"
+    "slug": "sd概念342",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0343",
@@ -7200,7 +7585,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念343\n\nSD概念",
-    "slug": "sd概念343"
+    "slug": "sd概念343",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0344",
@@ -7221,7 +7607,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念344\n\nSD概念",
-    "slug": "sd概念344"
+    "slug": "sd概念344",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0345",
@@ -7242,7 +7629,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念345\n\nSD概念",
-    "slug": "sd概念345"
+    "slug": "sd概念345",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0346",
@@ -7263,7 +7651,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念346\n\nSD概念",
-    "slug": "sd概念346"
+    "slug": "sd概念346",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0347",
@@ -7284,7 +7673,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念347\n\nSD概念",
-    "slug": "sd概念347"
+    "slug": "sd概念347",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0348",
@@ -7305,7 +7695,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念348\n\nSD概念",
-    "slug": "sd概念348"
+    "slug": "sd概念348",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0349",
@@ -7326,7 +7717,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念349\n\nSD概念",
-    "slug": "sd概念349"
+    "slug": "sd概念349",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0350",
@@ -7347,7 +7739,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念350\n\nSD概念",
-    "slug": "sd概念350"
+    "slug": "sd概念350",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0351",
@@ -7368,7 +7761,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念351\n\nSD概念",
-    "slug": "sd概念351"
+    "slug": "sd概念351",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0352",
@@ -7389,7 +7783,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念352\n\nSD概念",
-    "slug": "sd概念352"
+    "slug": "sd概念352",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0353",
@@ -7410,7 +7805,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念353\n\nSD概念",
-    "slug": "sd概念353"
+    "slug": "sd概念353",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0354",
@@ -7431,7 +7827,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念354\n\nSD概念",
-    "slug": "sd概念354"
+    "slug": "sd概念354",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0355",
@@ -7452,7 +7849,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念355\n\nSD概念",
-    "slug": "sd概念355"
+    "slug": "sd概念355",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0356",
@@ -7473,7 +7871,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念356\n\nSD概念",
-    "slug": "sd概念356"
+    "slug": "sd概念356",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0357",
@@ -7494,7 +7893,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念357\n\nSD概念",
-    "slug": "sd概念357"
+    "slug": "sd概念357",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0358",
@@ -7515,7 +7915,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念358\n\nSD概念",
-    "slug": "sd概念358"
+    "slug": "sd概念358",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0359",
@@ -7536,7 +7937,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念359\n\nSD概念",
-    "slug": "sd概念359"
+    "slug": "sd概念359",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0360",
@@ -7557,7 +7959,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念360\n\nSD概念",
-    "slug": "sd概念360"
+    "slug": "sd概念360",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0361",
@@ -7578,7 +7981,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念361\n\nSD概念",
-    "slug": "sd概念361"
+    "slug": "sd概念361",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0362",
@@ -7599,7 +8003,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念362\n\nSD概念",
-    "slug": "sd概念362"
+    "slug": "sd概念362",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0363",
@@ -7620,7 +8025,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念363\n\nSD概念",
-    "slug": "sd概念363"
+    "slug": "sd概念363",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0364",
@@ -7641,7 +8047,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念364\n\nSD概念",
-    "slug": "sd概念364"
+    "slug": "sd概念364",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0365",
@@ -7662,7 +8069,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念365\n\nSD概念",
-    "slug": "sd概念365"
+    "slug": "sd概念365",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0366",
@@ -7683,7 +8091,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念366\n\nSD概念",
-    "slug": "sd概念366"
+    "slug": "sd概念366",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0367",
@@ -7704,7 +8113,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念367\n\nSD概念",
-    "slug": "sd概念367"
+    "slug": "sd概念367",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0368",
@@ -7725,7 +8135,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念368\n\nSD概念",
-    "slug": "sd概念368"
+    "slug": "sd概念368",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0369",
@@ -7746,7 +8157,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念369\n\nSD概念",
-    "slug": "sd概念369"
+    "slug": "sd概念369",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0370",
@@ -7767,7 +8179,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念370\n\nSD概念",
-    "slug": "sd概念370"
+    "slug": "sd概念370",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0371",
@@ -7788,7 +8201,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念371\n\nSD概念",
-    "slug": "sd概念371"
+    "slug": "sd概念371",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0372",
@@ -7809,7 +8223,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念372\n\nSD概念",
-    "slug": "sd概念372"
+    "slug": "sd概念372",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0373",
@@ -7830,7 +8245,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念373\n\nSD概念",
-    "slug": "sd概念373"
+    "slug": "sd概念373",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0374",
@@ -7851,7 +8267,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念374\n\nSD概念",
-    "slug": "sd概念374"
+    "slug": "sd概念374",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0375",
@@ -7872,7 +8289,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念375\n\nSD概念",
-    "slug": "sd概念375"
+    "slug": "sd概念375",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0376",
@@ -7893,7 +8311,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念376\n\nSD概念",
-    "slug": "sd概念376"
+    "slug": "sd概念376",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0377",
@@ -7914,7 +8333,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念377\n\nSD概念",
-    "slug": "sd概念377"
+    "slug": "sd概念377",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0378",
@@ -7935,7 +8355,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念378\n\nSD概念",
-    "slug": "sd概念378"
+    "slug": "sd概念378",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0379",
@@ -7956,7 +8377,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念379\n\nSD概念",
-    "slug": "sd概念379"
+    "slug": "sd概念379",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0380",
@@ -7977,7 +8399,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念380\n\nSD概念",
-    "slug": "sd概念380"
+    "slug": "sd概念380",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0381",
@@ -7998,7 +8421,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念381\n\nSD概念",
-    "slug": "sd概念381"
+    "slug": "sd概念381",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0382",
@@ -8019,7 +8443,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念382\n\nSD概念",
-    "slug": "sd概念382"
+    "slug": "sd概念382",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0383",
@@ -8040,7 +8465,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念383\n\nSD概念",
-    "slug": "sd概念383"
+    "slug": "sd概念383",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0384",
@@ -8061,7 +8487,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念384\n\nSD概念",
-    "slug": "sd概念384"
+    "slug": "sd概念384",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0385",
@@ -8082,7 +8509,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念385\n\nSD概念",
-    "slug": "sd概念385"
+    "slug": "sd概念385",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0386",
@@ -8103,7 +8531,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念386\n\nSD概念",
-    "slug": "sd概念386"
+    "slug": "sd概念386",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0387",
@@ -8124,7 +8553,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念387\n\nSD概念",
-    "slug": "sd概念387"
+    "slug": "sd概念387",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0388",
@@ -8145,7 +8575,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念388\n\nSD概念",
-    "slug": "sd概念388"
+    "slug": "sd概念388",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0389",
@@ -8166,7 +8597,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念389\n\nSD概念",
-    "slug": "sd概念389"
+    "slug": "sd概念389",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0390",
@@ -8187,7 +8619,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念390\n\nSD概念",
-    "slug": "sd概念390"
+    "slug": "sd概念390",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0391",
@@ -8208,7 +8641,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念391\n\nSD概念",
-    "slug": "sd概念391"
+    "slug": "sd概念391",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0392",
@@ -8229,7 +8663,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念392\n\nSD概念",
-    "slug": "sd概念392"
+    "slug": "sd概念392",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0393",
@@ -8250,7 +8685,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念393\n\nSD概念",
-    "slug": "sd概念393"
+    "slug": "sd概念393",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0394",
@@ -8271,7 +8707,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念394\n\nSD概念",
-    "slug": "sd概念394"
+    "slug": "sd概念394",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0395",
@@ -8292,7 +8729,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念395\n\nSD概念",
-    "slug": "sd概念395"
+    "slug": "sd概念395",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0396",
@@ -8313,7 +8751,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念396\n\nSD概念",
-    "slug": "sd概念396"
+    "slug": "sd概念396",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0397",
@@ -8334,7 +8773,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念397\n\nSD概念",
-    "slug": "sd概念397"
+    "slug": "sd概念397",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0398",
@@ -8355,7 +8795,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念398\n\nSD概念",
-    "slug": "sd概念398"
+    "slug": "sd概念398",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0399",
@@ -8376,7 +8817,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念399\n\nSD概念",
-    "slug": "sd概念399"
+    "slug": "sd概念399",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0400",
@@ -8397,7 +8839,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念400\n\nSD概念",
-    "slug": "sd概念400"
+    "slug": "sd概念400",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0401",
@@ -8418,7 +8861,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念401\n\nSD概念",
-    "slug": "sd概念401"
+    "slug": "sd概念401",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0402",
@@ -8439,7 +8883,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念402\n\nSD概念",
-    "slug": "sd概念402"
+    "slug": "sd概念402",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0403",
@@ -8460,7 +8905,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念403\n\nSD概念",
-    "slug": "sd概念403"
+    "slug": "sd概念403",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0404",
@@ -8481,7 +8927,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念404\n\nSD概念",
-    "slug": "sd概念404"
+    "slug": "sd概念404",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0405",
@@ -8502,7 +8949,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念405\n\nSD概念",
-    "slug": "sd概念405"
+    "slug": "sd概念405",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0406",
@@ -8523,7 +8971,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念406\n\nSD概念",
-    "slug": "sd概念406"
+    "slug": "sd概念406",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0407",
@@ -8544,7 +8993,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念407\n\nSD概念",
-    "slug": "sd概念407"
+    "slug": "sd概念407",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0408",
@@ -8565,7 +9015,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念408\n\nSD概念",
-    "slug": "sd概念408"
+    "slug": "sd概念408",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0409",
@@ -8586,7 +9037,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念409\n\nSD概念",
-    "slug": "sd概念409"
+    "slug": "sd概念409",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0410",
@@ -8607,7 +9059,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念410\n\nSD概念",
-    "slug": "sd概念410"
+    "slug": "sd概念410",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0411",
@@ -8628,7 +9081,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念411\n\nSD概念",
-    "slug": "sd概念411"
+    "slug": "sd概念411",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0412",
@@ -8649,7 +9103,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念412\n\nSD概念",
-    "slug": "sd概念412"
+    "slug": "sd概念412",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0413",
@@ -8670,7 +9125,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念413\n\nSD概念",
-    "slug": "sd概念413"
+    "slug": "sd概念413",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0414",
@@ -8691,7 +9147,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念414\n\nSD概念",
-    "slug": "sd概念414"
+    "slug": "sd概念414",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0415",
@@ -8712,7 +9169,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念415\n\nSD概念",
-    "slug": "sd概念415"
+    "slug": "sd概念415",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0416",
@@ -8733,7 +9191,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念416\n\nSD概念",
-    "slug": "sd概念416"
+    "slug": "sd概念416",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0417",
@@ -8754,7 +9213,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念417\n\nSD概念",
-    "slug": "sd概念417"
+    "slug": "sd概念417",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0418",
@@ -8775,7 +9235,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念418\n\nSD概念",
-    "slug": "sd概念418"
+    "slug": "sd概念418",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0419",
@@ -8796,7 +9257,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念419\n\nSD概念",
-    "slug": "sd概念419"
+    "slug": "sd概念419",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0420",
@@ -8817,7 +9279,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念420\n\nSD概念",
-    "slug": "sd概念420"
+    "slug": "sd概念420",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0421",
@@ -8838,7 +9301,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念421\n\nSD概念",
-    "slug": "sd概念421"
+    "slug": "sd概念421",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0422",
@@ -8859,7 +9323,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念422\n\nSD概念",
-    "slug": "sd概念422"
+    "slug": "sd概念422",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0423",
@@ -8880,7 +9345,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念423\n\nSD概念",
-    "slug": "sd概念423"
+    "slug": "sd概念423",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0424",
@@ -8901,7 +9367,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念424\n\nSD概念",
-    "slug": "sd概念424"
+    "slug": "sd概念424",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0425",
@@ -8922,7 +9389,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念425\n\nSD概念",
-    "slug": "sd概念425"
+    "slug": "sd概念425",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0426",
@@ -8943,7 +9411,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念426\n\nSD概念",
-    "slug": "sd概念426"
+    "slug": "sd概念426",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0427",
@@ -8964,7 +9433,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念427\n\nSD概念",
-    "slug": "sd概念427"
+    "slug": "sd概念427",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0428",
@@ -8985,7 +9455,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念428\n\nSD概念",
-    "slug": "sd概念428"
+    "slug": "sd概念428",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0429",
@@ -9006,7 +9477,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念429\n\nSD概念",
-    "slug": "sd概念429"
+    "slug": "sd概念429",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0430",
@@ -9027,7 +9499,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念430\n\nSD概念",
-    "slug": "sd概念430"
+    "slug": "sd概念430",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0431",
@@ -9048,7 +9521,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念431\n\nSD概念",
-    "slug": "sd概念431"
+    "slug": "sd概念431",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0432",
@@ -9069,7 +9543,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念432\n\nSD概念",
-    "slug": "sd概念432"
+    "slug": "sd概念432",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0433",
@@ -9090,7 +9565,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念433\n\nSD概念",
-    "slug": "sd概念433"
+    "slug": "sd概念433",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0434",
@@ -9111,7 +9587,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念434\n\nSD概念",
-    "slug": "sd概念434"
+    "slug": "sd概念434",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0435",
@@ -9132,7 +9609,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念435\n\nSD概念",
-    "slug": "sd概念435"
+    "slug": "sd概念435",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0436",
@@ -9153,7 +9631,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念436\n\nSD概念",
-    "slug": "sd概念436"
+    "slug": "sd概念436",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0437",
@@ -9174,7 +9653,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念437\n\nSD概念",
-    "slug": "sd概念437"
+    "slug": "sd概念437",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0438",
@@ -9195,7 +9675,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念438\n\nSD概念",
-    "slug": "sd概念438"
+    "slug": "sd概念438",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0439",
@@ -9216,7 +9697,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念439\n\nSD概念",
-    "slug": "sd概念439"
+    "slug": "sd概念439",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0440",
@@ -9237,7 +9719,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念440\n\nSD概念",
-    "slug": "sd概念440"
+    "slug": "sd概念440",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0441",
@@ -9258,7 +9741,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念441\n\nSD概念",
-    "slug": "sd概念441"
+    "slug": "sd概念441",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0442",
@@ -9279,7 +9763,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念442\n\nSD概念",
-    "slug": "sd概念442"
+    "slug": "sd概念442",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0443",
@@ -9300,7 +9785,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念443\n\nSD概念",
-    "slug": "sd概念443"
+    "slug": "sd概念443",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0444",
@@ -9321,7 +9807,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念444\n\nSD概念",
-    "slug": "sd概念444"
+    "slug": "sd概念444",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0445",
@@ -9342,7 +9829,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念445\n\nSD概念",
-    "slug": "sd概念445"
+    "slug": "sd概念445",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0446",
@@ -9363,7 +9851,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念446\n\nSD概念",
-    "slug": "sd概念446"
+    "slug": "sd概念446",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0447",
@@ -9384,7 +9873,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念447\n\nSD概念",
-    "slug": "sd概念447"
+    "slug": "sd概念447",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0448",
@@ -9405,7 +9895,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念448\n\nSD概念",
-    "slug": "sd概念448"
+    "slug": "sd概念448",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0449",
@@ -9426,7 +9917,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念449\n\nSD概念",
-    "slug": "sd概念449"
+    "slug": "sd概念449",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0450",
@@ -9447,7 +9939,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念450\n\nSD概念",
-    "slug": "sd概念450"
+    "slug": "sd概念450",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0451",
@@ -9468,7 +9961,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念451\n\nSD概念",
-    "slug": "sd概念451"
+    "slug": "sd概念451",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0452",
@@ -9489,7 +9983,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念452\n\nSD概念",
-    "slug": "sd概念452"
+    "slug": "sd概念452",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0453",
@@ -9510,7 +10005,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念453\n\nSD概念",
-    "slug": "sd概念453"
+    "slug": "sd概念453",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0454",
@@ -9531,7 +10027,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念454\n\nSD概念",
-    "slug": "sd概念454"
+    "slug": "sd概念454",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0455",
@@ -9552,7 +10049,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念455\n\nSD概念",
-    "slug": "sd概念455"
+    "slug": "sd概念455",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0456",
@@ -9573,7 +10071,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念456\n\nSD概念",
-    "slug": "sd概念456"
+    "slug": "sd概念456",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0457",
@@ -9594,7 +10093,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念457\n\nSD概念",
-    "slug": "sd概念457"
+    "slug": "sd概念457",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0458",
@@ -9615,7 +10115,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念458\n\nSD概念",
-    "slug": "sd概念458"
+    "slug": "sd概念458",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0459",
@@ -9636,7 +10137,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念459\n\nSD概念",
-    "slug": "sd概念459"
+    "slug": "sd概念459",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0460",
@@ -9657,7 +10159,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念460\n\nSD概念",
-    "slug": "sd概念460"
+    "slug": "sd概念460",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0461",
@@ -9678,7 +10181,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念461\n\nSD概念",
-    "slug": "sd概念461"
+    "slug": "sd概念461",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0462",
@@ -9699,7 +10203,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念462\n\nSD概念",
-    "slug": "sd概念462"
+    "slug": "sd概念462",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0463",
@@ -9720,7 +10225,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念463\n\nSD概念",
-    "slug": "sd概念463"
+    "slug": "sd概念463",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0464",
@@ -9741,7 +10247,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念464\n\nSD概念",
-    "slug": "sd概念464"
+    "slug": "sd概念464",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0465",
@@ -9762,7 +10269,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念465\n\nSD概念",
-    "slug": "sd概念465"
+    "slug": "sd概念465",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0466",
@@ -9783,7 +10291,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念466\n\nSD概念",
-    "slug": "sd概念466"
+    "slug": "sd概念466",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0467",
@@ -9804,7 +10313,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念467\n\nSD概念",
-    "slug": "sd概念467"
+    "slug": "sd概念467",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0468",
@@ -9825,7 +10335,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念468\n\nSD概念",
-    "slug": "sd概念468"
+    "slug": "sd概念468",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0469",
@@ -9846,7 +10357,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念469\n\nSD概念",
-    "slug": "sd概念469"
+    "slug": "sd概念469",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0470",
@@ -9867,7 +10379,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念470\n\nSD概念",
-    "slug": "sd概念470"
+    "slug": "sd概念470",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0471",
@@ -9888,7 +10401,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念471\n\nSD概念",
-    "slug": "sd概念471"
+    "slug": "sd概念471",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0472",
@@ -9909,7 +10423,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念472\n\nSD概念",
-    "slug": "sd概念472"
+    "slug": "sd概念472",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0473",
@@ -9930,7 +10445,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念473\n\nSD概念",
-    "slug": "sd概念473"
+    "slug": "sd概念473",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0474",
@@ -9951,7 +10467,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念474\n\nSD概念",
-    "slug": "sd概念474"
+    "slug": "sd概念474",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0475",
@@ -9972,7 +10489,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念475\n\nSD概念",
-    "slug": "sd概念475"
+    "slug": "sd概念475",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0476",
@@ -9993,7 +10511,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念476\n\nSD概念",
-    "slug": "sd概念476"
+    "slug": "sd概念476",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0477",
@@ -10014,7 +10533,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念477\n\nSD概念",
-    "slug": "sd概念477"
+    "slug": "sd概念477",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0478",
@@ -10035,7 +10555,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念478\n\nSD概念",
-    "slug": "sd概念478"
+    "slug": "sd概念478",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0479",
@@ -10056,7 +10577,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念479\n\nSD概念",
-    "slug": "sd概念479"
+    "slug": "sd概念479",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0480",
@@ -10077,7 +10599,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念480\n\nSD概念",
-    "slug": "sd概念480"
+    "slug": "sd概念480",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0481",
@@ -10098,7 +10621,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念481\n\nSD概念",
-    "slug": "sd概念481"
+    "slug": "sd概念481",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0482",
@@ -10119,7 +10643,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念482\n\nSD概念",
-    "slug": "sd概念482"
+    "slug": "sd概念482",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0483",
@@ -10140,7 +10665,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念483\n\nSD概念",
-    "slug": "sd概念483"
+    "slug": "sd概念483",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0484",
@@ -10161,7 +10687,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念484\n\nSD概念",
-    "slug": "sd概念484"
+    "slug": "sd概念484",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0485",
@@ -10182,7 +10709,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念485\n\nSD概念",
-    "slug": "sd概念485"
+    "slug": "sd概念485",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0486",
@@ -10203,7 +10731,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念486\n\nSD概念",
-    "slug": "sd概念486"
+    "slug": "sd概念486",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0487",
@@ -10224,7 +10753,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念487\n\nSD概念",
-    "slug": "sd概念487"
+    "slug": "sd概念487",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0488",
@@ -10245,7 +10775,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念488\n\nSD概念",
-    "slug": "sd概念488"
+    "slug": "sd概念488",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0489",
@@ -10266,7 +10797,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念489\n\nSD概念",
-    "slug": "sd概念489"
+    "slug": "sd概念489",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0490",
@@ -10287,7 +10819,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念490\n\nSD概念",
-    "slug": "sd概念490"
+    "slug": "sd概念490",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0491",
@@ -10308,7 +10841,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念491\n\nSD概念",
-    "slug": "sd概念491"
+    "slug": "sd概念491",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0492",
@@ -10329,7 +10863,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念492\n\nSD概念",
-    "slug": "sd概念492"
+    "slug": "sd概念492",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0493",
@@ -10350,7 +10885,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念493\n\nSD概念",
-    "slug": "sd概念493"
+    "slug": "sd概念493",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0494",
@@ -10371,7 +10907,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念494\n\nSD概念",
-    "slug": "sd概念494"
+    "slug": "sd概念494",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0495",
@@ -10392,7 +10929,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念495\n\nSD概念",
-    "slug": "sd概念495"
+    "slug": "sd概念495",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0496",
@@ -10413,7 +10951,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念496\n\nSD概念",
-    "slug": "sd概念496"
+    "slug": "sd概念496",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0497",
@@ -10434,7 +10973,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念497\n\nSD概念",
-    "slug": "sd概念497"
+    "slug": "sd概念497",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0498",
@@ -10455,7 +10995,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念498\n\nSD概念",
-    "slug": "sd概念498"
+    "slug": "sd概念498",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0499",
@@ -10476,7 +11017,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念499\n\nSD概念",
-    "slug": "sd概念499"
+    "slug": "sd概念499",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0500",
@@ -10497,7 +11039,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念500\n\nSD概念",
-    "slug": "sd概念500"
+    "slug": "sd概念500",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0501",
@@ -10518,7 +11061,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念501\n\nSD概念",
-    "slug": "sd概念501"
+    "slug": "sd概念501",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0502",
@@ -10539,7 +11083,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念502\n\nSD概念",
-    "slug": "sd概念502"
+    "slug": "sd概念502",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0503",
@@ -10560,7 +11105,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念503\n\nSD概念",
-    "slug": "sd概念503"
+    "slug": "sd概念503",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0504",
@@ -10581,7 +11127,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念504\n\nSD概念",
-    "slug": "sd概念504"
+    "slug": "sd概念504",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0505",
@@ -10602,7 +11149,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念505\n\nSD概念",
-    "slug": "sd概念505"
+    "slug": "sd概念505",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0506",
@@ -10623,7 +11171,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念506\n\nSD概念",
-    "slug": "sd概念506"
+    "slug": "sd概念506",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0507",
@@ -10644,7 +11193,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念507\n\nSD概念",
-    "slug": "sd概念507"
+    "slug": "sd概念507",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0508",
@@ -10665,7 +11215,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念508\n\nSD概念",
-    "slug": "sd概念508"
+    "slug": "sd概念508",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0509",
@@ -10686,7 +11237,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念509\n\nSD概念",
-    "slug": "sd概念509"
+    "slug": "sd概念509",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0510",
@@ -10707,7 +11259,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念510\n\nSD概念",
-    "slug": "sd概念510"
+    "slug": "sd概念510",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0511",
@@ -10728,7 +11281,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念511\n\nSD概念",
-    "slug": "sd概念511"
+    "slug": "sd概念511",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0512",
@@ -10749,7 +11303,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念512\n\nSD概念",
-    "slug": "sd概念512"
+    "slug": "sd概念512",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0513",
@@ -10770,7 +11325,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念513\n\nSD概念",
-    "slug": "sd概念513"
+    "slug": "sd概念513",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0514",
@@ -10791,7 +11347,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念514\n\nSD概念",
-    "slug": "sd概念514"
+    "slug": "sd概念514",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0515",
@@ -10812,7 +11369,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念515\n\nSD概念",
-    "slug": "sd概念515"
+    "slug": "sd概念515",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0516",
@@ -10833,7 +11391,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念516\n\nSD概念",
-    "slug": "sd概念516"
+    "slug": "sd概念516",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0517",
@@ -10854,7 +11413,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念517\n\nSD概念",
-    "slug": "sd概念517"
+    "slug": "sd概念517",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0518",
@@ -10875,7 +11435,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念518\n\nSD概念",
-    "slug": "sd概念518"
+    "slug": "sd概念518",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0519",
@@ -10896,7 +11457,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念519\n\nSD概念",
-    "slug": "sd概念519"
+    "slug": "sd概念519",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0520",
@@ -10917,7 +11479,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念520\n\nSD概念",
-    "slug": "sd概念520"
+    "slug": "sd概念520",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0521",
@@ -10938,7 +11501,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念521\n\nSD概念",
-    "slug": "sd概念521"
+    "slug": "sd概念521",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0522",
@@ -10959,7 +11523,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念522\n\nSD概念",
-    "slug": "sd概念522"
+    "slug": "sd概念522",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0523",
@@ -10980,7 +11545,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念523\n\nSD概念",
-    "slug": "sd概念523"
+    "slug": "sd概念523",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0524",
@@ -11001,7 +11567,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念524\n\nSD概念",
-    "slug": "sd概念524"
+    "slug": "sd概念524",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0525",
@@ -11022,7 +11589,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念525\n\nSD概念",
-    "slug": "sd概念525"
+    "slug": "sd概念525",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0526",
@@ -11043,7 +11611,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念526\n\nSD概念",
-    "slug": "sd概念526"
+    "slug": "sd概念526",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0527",
@@ -11064,7 +11633,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念527\n\nSD概念",
-    "slug": "sd概念527"
+    "slug": "sd概念527",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0528",
@@ -11085,7 +11655,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念528\n\nSD概念",
-    "slug": "sd概念528"
+    "slug": "sd概念528",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0529",
@@ -11106,7 +11677,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念529\n\nSD概念",
-    "slug": "sd概念529"
+    "slug": "sd概念529",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0530",
@@ -11127,7 +11699,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念530\n\nSD概念",
-    "slug": "sd概念530"
+    "slug": "sd概念530",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0531",
@@ -11148,7 +11721,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念531\n\nSD概念",
-    "slug": "sd概念531"
+    "slug": "sd概念531",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0532",
@@ -11169,7 +11743,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念532\n\nSD概念",
-    "slug": "sd概念532"
+    "slug": "sd概念532",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0533",
@@ -11190,7 +11765,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念533\n\nSD概念",
-    "slug": "sd概念533"
+    "slug": "sd概念533",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0534",
@@ -11211,7 +11787,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念534\n\nSD概念",
-    "slug": "sd概念534"
+    "slug": "sd概念534",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0535",
@@ -11232,7 +11809,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念535\n\nSD概念",
-    "slug": "sd概念535"
+    "slug": "sd概念535",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0536",
@@ -11253,7 +11831,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念536\n\nSD概念",
-    "slug": "sd概念536"
+    "slug": "sd概念536",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0537",
@@ -11274,7 +11853,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念537\n\nSD概念",
-    "slug": "sd概念537"
+    "slug": "sd概念537",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0538",
@@ -11295,7 +11875,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念538\n\nSD概念",
-    "slug": "sd概念538"
+    "slug": "sd概念538",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0539",
@@ -11316,7 +11897,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念539\n\nSD概念",
-    "slug": "sd概念539"
+    "slug": "sd概念539",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0540",
@@ -11337,7 +11919,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念540\n\nSD概念",
-    "slug": "sd概念540"
+    "slug": "sd概念540",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0541",
@@ -11358,7 +11941,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念541\n\nSD概念",
-    "slug": "sd概念541"
+    "slug": "sd概念541",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0542",
@@ -11379,7 +11963,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念542\n\nSD概念",
-    "slug": "sd概念542"
+    "slug": "sd概念542",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0543",
@@ -11400,7 +11985,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念543\n\nSD概念",
-    "slug": "sd概念543"
+    "slug": "sd概念543",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0544",
@@ -11421,7 +12007,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念544\n\nSD概念",
-    "slug": "sd概念544"
+    "slug": "sd概念544",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0545",
@@ -11442,7 +12029,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念545\n\nSD概念",
-    "slug": "sd概念545"
+    "slug": "sd概念545",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0546",
@@ -11463,7 +12051,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念546\n\nSD概念",
-    "slug": "sd概念546"
+    "slug": "sd概念546",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0547",
@@ -11484,7 +12073,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念547\n\nSD概念",
-    "slug": "sd概念547"
+    "slug": "sd概念547",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0548",
@@ -11505,7 +12095,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念548\n\nSD概念",
-    "slug": "sd概念548"
+    "slug": "sd概念548",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0549",
@@ -11526,7 +12117,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念549\n\nSD概念",
-    "slug": "sd概念549"
+    "slug": "sd概念549",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0550",
@@ -11547,7 +12139,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念550\n\nSD概念",
-    "slug": "sd概念550"
+    "slug": "sd概念550",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0551",
@@ -11568,7 +12161,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念551\n\nSD概念",
-    "slug": "sd概念551"
+    "slug": "sd概念551",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0552",
@@ -11589,7 +12183,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念552\n\nSD概念",
-    "slug": "sd概念552"
+    "slug": "sd概念552",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0553",
@@ -11610,7 +12205,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念553\n\nSD概念",
-    "slug": "sd概念553"
+    "slug": "sd概念553",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0554",
@@ -11631,7 +12227,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念554\n\nSD概念",
-    "slug": "sd概念554"
+    "slug": "sd概念554",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0555",
@@ -11652,7 +12249,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念555\n\nSD概念",
-    "slug": "sd概念555"
+    "slug": "sd概念555",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0556",
@@ -11673,7 +12271,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念556\n\nSD概念",
-    "slug": "sd概念556"
+    "slug": "sd概念556",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0557",
@@ -11694,7 +12293,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念557\n\nSD概念",
-    "slug": "sd概念557"
+    "slug": "sd概念557",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0558",
@@ -11715,7 +12315,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念558\n\nSD概念",
-    "slug": "sd概念558"
+    "slug": "sd概念558",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0559",
@@ -11736,7 +12337,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念559\n\nSD概念",
-    "slug": "sd概念559"
+    "slug": "sd概念559",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0560",
@@ -11757,7 +12359,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念560\n\nSD概念",
-    "slug": "sd概念560"
+    "slug": "sd概念560",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0561",
@@ -11778,7 +12381,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念561\n\nSD概念",
-    "slug": "sd概念561"
+    "slug": "sd概念561",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0562",
@@ -11799,7 +12403,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念562\n\nSD概念",
-    "slug": "sd概念562"
+    "slug": "sd概念562",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0563",
@@ -11820,7 +12425,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念563\n\nSD概念",
-    "slug": "sd概念563"
+    "slug": "sd概念563",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0564",
@@ -11841,7 +12447,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念564\n\nSD概念",
-    "slug": "sd概念564"
+    "slug": "sd概念564",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0565",
@@ -11862,7 +12469,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念565\n\nSD概念",
-    "slug": "sd概念565"
+    "slug": "sd概念565",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0566",
@@ -11883,7 +12491,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念566\n\nSD概念",
-    "slug": "sd概念566"
+    "slug": "sd概念566",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0567",
@@ -11904,7 +12513,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念567\n\nSD概念",
-    "slug": "sd概念567"
+    "slug": "sd概念567",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0568",
@@ -11925,7 +12535,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念568\n\nSD概念",
-    "slug": "sd概念568"
+    "slug": "sd概念568",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0569",
@@ -11946,7 +12557,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念569\n\nSD概念",
-    "slug": "sd概念569"
+    "slug": "sd概念569",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0570",
@@ -11967,7 +12579,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念570\n\nSD概念",
-    "slug": "sd概念570"
+    "slug": "sd概念570",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0571",
@@ -11988,7 +12601,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念571\n\nSD概念",
-    "slug": "sd概念571"
+    "slug": "sd概念571",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0572",
@@ -12009,7 +12623,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念572\n\nSD概念",
-    "slug": "sd概念572"
+    "slug": "sd概念572",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0573",
@@ -12030,7 +12645,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念573\n\nSD概念",
-    "slug": "sd概念573"
+    "slug": "sd概念573",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0574",
@@ -12051,7 +12667,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念574\n\nSD概念",
-    "slug": "sd概念574"
+    "slug": "sd概念574",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0575",
@@ -12072,7 +12689,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念575\n\nSD概念",
-    "slug": "sd概念575"
+    "slug": "sd概念575",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0576",
@@ -12093,7 +12711,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念576\n\nSD概念",
-    "slug": "sd概念576"
+    "slug": "sd概念576",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0577",
@@ -12114,7 +12733,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念577\n\nSD概念",
-    "slug": "sd概念577"
+    "slug": "sd概念577",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0578",
@@ -12135,7 +12755,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念578\n\nSD概念",
-    "slug": "sd概念578"
+    "slug": "sd概念578",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0579",
@@ -12156,7 +12777,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念579\n\nSD概念",
-    "slug": "sd概念579"
+    "slug": "sd概念579",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0580",
@@ -12177,7 +12799,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念580\n\nSD概念",
-    "slug": "sd概念580"
+    "slug": "sd概念580",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0581",
@@ -12198,7 +12821,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念581\n\nSD概念",
-    "slug": "sd概念581"
+    "slug": "sd概念581",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0582",
@@ -12219,7 +12843,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念582\n\nSD概念",
-    "slug": "sd概念582"
+    "slug": "sd概念582",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0583",
@@ -12240,7 +12865,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念583\n\nSD概念",
-    "slug": "sd概念583"
+    "slug": "sd概念583",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0584",
@@ -12261,7 +12887,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念584\n\nSD概念",
-    "slug": "sd概念584"
+    "slug": "sd概念584",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0585",
@@ -12282,7 +12909,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念585\n\nSD概念",
-    "slug": "sd概念585"
+    "slug": "sd概念585",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0586",
@@ -12303,7 +12931,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念586\n\nSD概念",
-    "slug": "sd概念586"
+    "slug": "sd概念586",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0587",
@@ -12324,7 +12953,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念587\n\nSD概念",
-    "slug": "sd概念587"
+    "slug": "sd概念587",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0588",
@@ -12345,7 +12975,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念588\n\nSD概念",
-    "slug": "sd概念588"
+    "slug": "sd概念588",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0589",
@@ -12366,7 +12997,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念589\n\nSD概念",
-    "slug": "sd概念589"
+    "slug": "sd概念589",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0590",
@@ -12387,7 +13019,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念590\n\nSD概念",
-    "slug": "sd概念590"
+    "slug": "sd概念590",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0591",
@@ -12408,7 +13041,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念591\n\nSD概念",
-    "slug": "sd概念591"
+    "slug": "sd概念591",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0592",
@@ -12429,7 +13063,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念592\n\nSD概念",
-    "slug": "sd概念592"
+    "slug": "sd概念592",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0593",
@@ -12450,7 +13085,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念593\n\nSD概念",
-    "slug": "sd概念593"
+    "slug": "sd概念593",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0594",
@@ -12471,7 +13107,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念594\n\nSD概念",
-    "slug": "sd概念594"
+    "slug": "sd概念594",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0595",
@@ -12492,7 +13129,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念595\n\nSD概念",
-    "slug": "sd概念595"
+    "slug": "sd概念595",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0596",
@@ -12513,7 +13151,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念596\n\nSD概念",
-    "slug": "sd概念596"
+    "slug": "sd概念596",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0597",
@@ -12534,7 +13173,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念597\n\nSD概念",
-    "slug": "sd概念597"
+    "slug": "sd概念597",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0598",
@@ -12555,7 +13195,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念598\n\nSD概念",
-    "slug": "sd概念598"
+    "slug": "sd概念598",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0599",
@@ -12576,7 +13217,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念599\n\nSD概念",
-    "slug": "sd概念599"
+    "slug": "sd概念599",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0600",
@@ -12597,7 +13239,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念600\n\nSD概念",
-    "slug": "sd概念600"
+    "slug": "sd概念600",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0601",
@@ -12618,7 +13261,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念601\n\nSD概念",
-    "slug": "sd概念601"
+    "slug": "sd概念601",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0602",
@@ -12639,7 +13283,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念602\n\nSD概念",
-    "slug": "sd概念602"
+    "slug": "sd概念602",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0603",
@@ -12660,7 +13305,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念603\n\nSD概念",
-    "slug": "sd概念603"
+    "slug": "sd概念603",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0604",
@@ -12681,7 +13327,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念604\n\nSD概念",
-    "slug": "sd概念604"
+    "slug": "sd概念604",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0605",
@@ -12702,7 +13349,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念605\n\nSD概念",
-    "slug": "sd概念605"
+    "slug": "sd概念605",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0606",
@@ -12723,7 +13371,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念606\n\nSD概念",
-    "slug": "sd概念606"
+    "slug": "sd概念606",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0607",
@@ -12744,7 +13393,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念607\n\nSD概念",
-    "slug": "sd概念607"
+    "slug": "sd概念607",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0608",
@@ -12765,7 +13415,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念608\n\nSD概念",
-    "slug": "sd概念608"
+    "slug": "sd概念608",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0609",
@@ -12786,7 +13437,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念609\n\nSD概念",
-    "slug": "sd概念609"
+    "slug": "sd概念609",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0610",
@@ -12807,7 +13459,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念610\n\nSD概念",
-    "slug": "sd概念610"
+    "slug": "sd概念610",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0611",
@@ -12828,7 +13481,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念611\n\nSD概念",
-    "slug": "sd概念611"
+    "slug": "sd概念611",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0612",
@@ -12849,7 +13503,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念612\n\nSD概念",
-    "slug": "sd概念612"
+    "slug": "sd概念612",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0613",
@@ -12870,7 +13525,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念613\n\nSD概念",
-    "slug": "sd概念613"
+    "slug": "sd概念613",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0614",
@@ -12891,7 +13547,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念614\n\nSD概念",
-    "slug": "sd概念614"
+    "slug": "sd概念614",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0615",
@@ -12912,7 +13569,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念615\n\nSD概念",
-    "slug": "sd概念615"
+    "slug": "sd概念615",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0616",
@@ -12933,7 +13591,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念616\n\nSD概念",
-    "slug": "sd概念616"
+    "slug": "sd概念616",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0617",
@@ -12954,7 +13613,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念617\n\nSD概念",
-    "slug": "sd概念617"
+    "slug": "sd概念617",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0618",
@@ -12975,7 +13635,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念618\n\nSD概念",
-    "slug": "sd概念618"
+    "slug": "sd概念618",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0619",
@@ -12996,7 +13657,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念619\n\nSD概念",
-    "slug": "sd概念619"
+    "slug": "sd概念619",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0620",
@@ -13017,7 +13679,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念620\n\nSD概念",
-    "slug": "sd概念620"
+    "slug": "sd概念620",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0621",
@@ -13038,7 +13701,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念621\n\nSD概念",
-    "slug": "sd概念621"
+    "slug": "sd概念621",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0622",
@@ -13059,7 +13723,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念622\n\nSD概念",
-    "slug": "sd概念622"
+    "slug": "sd概念622",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0623",
@@ -13080,7 +13745,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念623\n\nSD概念",
-    "slug": "sd概念623"
+    "slug": "sd概念623",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0624",
@@ -13101,7 +13767,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念624\n\nSD概念",
-    "slug": "sd概念624"
+    "slug": "sd概念624",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0625",
@@ -13122,7 +13789,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念625\n\nSD概念",
-    "slug": "sd概念625"
+    "slug": "sd概念625",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0626",
@@ -13143,7 +13811,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念626\n\nSD概念",
-    "slug": "sd概念626"
+    "slug": "sd概念626",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0627",
@@ -13164,7 +13833,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念627\n\nSD概念",
-    "slug": "sd概念627"
+    "slug": "sd概念627",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0628",
@@ -13185,7 +13855,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念628\n\nSD概念",
-    "slug": "sd概念628"
+    "slug": "sd概念628",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0629",
@@ -13206,7 +13877,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念629\n\nSD概念",
-    "slug": "sd概念629"
+    "slug": "sd概念629",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0630",
@@ -13227,7 +13899,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念630\n\nSD概念",
-    "slug": "sd概念630"
+    "slug": "sd概念630",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0631",
@@ -13248,7 +13921,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念631\n\nSD概念",
-    "slug": "sd概念631"
+    "slug": "sd概念631",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0632",
@@ -13269,7 +13943,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念632\n\nSD概念",
-    "slug": "sd概念632"
+    "slug": "sd概念632",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0633",
@@ -13290,7 +13965,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念633\n\nSD概念",
-    "slug": "sd概念633"
+    "slug": "sd概念633",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0634",
@@ -13311,7 +13987,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念634\n\nSD概念",
-    "slug": "sd概念634"
+    "slug": "sd概念634",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0635",
@@ -13332,7 +14009,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念635\n\nSD概念",
-    "slug": "sd概念635"
+    "slug": "sd概念635",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0636",
@@ -13353,7 +14031,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念636\n\nSD概念",
-    "slug": "sd概念636"
+    "slug": "sd概念636",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0637",
@@ -13374,7 +14053,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念637\n\nSD概念",
-    "slug": "sd概念637"
+    "slug": "sd概念637",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0638",
@@ -13395,7 +14075,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念638\n\nSD概念",
-    "slug": "sd概念638"
+    "slug": "sd概念638",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0639",
@@ -13416,7 +14097,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念639\n\nSD概念",
-    "slug": "sd概念639"
+    "slug": "sd概念639",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0640",
@@ -13437,7 +14119,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念640\n\nSD概念",
-    "slug": "sd概念640"
+    "slug": "sd概念640",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0641",
@@ -13458,7 +14141,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念641\n\nSD概念",
-    "slug": "sd概念641"
+    "slug": "sd概念641",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0642",
@@ -13479,7 +14163,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念642\n\nSD概念",
-    "slug": "sd概念642"
+    "slug": "sd概念642",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0643",
@@ -13500,7 +14185,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念643\n\nSD概念",
-    "slug": "sd概念643"
+    "slug": "sd概念643",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0644",
@@ -13521,7 +14207,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念644\n\nSD概念",
-    "slug": "sd概念644"
+    "slug": "sd概念644",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0645",
@@ -13542,7 +14229,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念645\n\nSD概念",
-    "slug": "sd概念645"
+    "slug": "sd概念645",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0646",
@@ -13563,7 +14251,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念646\n\nSD概念",
-    "slug": "sd概念646"
+    "slug": "sd概念646",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0647",
@@ -13584,7 +14273,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念647\n\nSD概念",
-    "slug": "sd概念647"
+    "slug": "sd概念647",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0648",
@@ -13605,7 +14295,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念648\n\nSD概念",
-    "slug": "sd概念648"
+    "slug": "sd概念648",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0649",
@@ -13626,7 +14317,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念649\n\nSD概念",
-    "slug": "sd概念649"
+    "slug": "sd概念649",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0650",
@@ -13647,7 +14339,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念650\n\nSD概念",
-    "slug": "sd概念650"
+    "slug": "sd概念650",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0651",
@@ -13668,7 +14361,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念651\n\nSD概念",
-    "slug": "sd概念651"
+    "slug": "sd概念651",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0652",
@@ -13689,7 +14383,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念652\n\nSD概念",
-    "slug": "sd概念652"
+    "slug": "sd概念652",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0653",
@@ -13710,7 +14405,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念653\n\nSD概念",
-    "slug": "sd概念653"
+    "slug": "sd概念653",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0654",
@@ -13731,7 +14427,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念654\n\nSD概念",
-    "slug": "sd概念654"
+    "slug": "sd概念654",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0655",
@@ -13752,7 +14449,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念655\n\nSD概念",
-    "slug": "sd概念655"
+    "slug": "sd概念655",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0656",
@@ -13773,7 +14471,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念656\n\nSD概念",
-    "slug": "sd概念656"
+    "slug": "sd概念656",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0657",
@@ -13794,7 +14493,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念657\n\nSD概念",
-    "slug": "sd概念657"
+    "slug": "sd概念657",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0658",
@@ -13815,7 +14515,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念658\n\nSD概念",
-    "slug": "sd概念658"
+    "slug": "sd概念658",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0659",
@@ -13836,7 +14537,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念659\n\nSD概念",
-    "slug": "sd概念659"
+    "slug": "sd概念659",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0660",
@@ -13857,7 +14559,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念660\n\nSD概念",
-    "slug": "sd概念660"
+    "slug": "sd概念660",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0661",
@@ -13878,7 +14581,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念661\n\nSD概念",
-    "slug": "sd概念661"
+    "slug": "sd概念661",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0662",
@@ -13899,7 +14603,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念662\n\nSD概念",
-    "slug": "sd概念662"
+    "slug": "sd概念662",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0663",
@@ -13920,7 +14625,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念663\n\nSD概念",
-    "slug": "sd概念663"
+    "slug": "sd概念663",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0664",
@@ -13941,7 +14647,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念664\n\nSD概念",
-    "slug": "sd概念664"
+    "slug": "sd概念664",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0665",
@@ -13962,7 +14669,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念665\n\nSD概念",
-    "slug": "sd概念665"
+    "slug": "sd概念665",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0666",
@@ -13983,7 +14691,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念666\n\nSD概念",
-    "slug": "sd概念666"
+    "slug": "sd概念666",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0667",
@@ -14004,7 +14713,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念667\n\nSD概念",
-    "slug": "sd概念667"
+    "slug": "sd概念667",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0668",
@@ -14025,7 +14735,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念668\n\nSD概念",
-    "slug": "sd概念668"
+    "slug": "sd概念668",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0669",
@@ -14046,7 +14757,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念669\n\nSD概念",
-    "slug": "sd概念669"
+    "slug": "sd概念669",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0670",
@@ -14067,7 +14779,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念670\n\nSD概念",
-    "slug": "sd概念670"
+    "slug": "sd概念670",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0671",
@@ -14088,7 +14801,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念671\n\nSD概念",
-    "slug": "sd概念671"
+    "slug": "sd概念671",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0672",
@@ -14109,7 +14823,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念672\n\nSD概念",
-    "slug": "sd概念672"
+    "slug": "sd概念672",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0673",
@@ -14130,7 +14845,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念673\n\nSD概念",
-    "slug": "sd概念673"
+    "slug": "sd概念673",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0674",
@@ -14151,7 +14867,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念674\n\nSD概念",
-    "slug": "sd概念674"
+    "slug": "sd概念674",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0675",
@@ -14172,7 +14889,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念675\n\nSD概念",
-    "slug": "sd概念675"
+    "slug": "sd概念675",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0676",
@@ -14193,7 +14911,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念676\n\nSD概念",
-    "slug": "sd概念676"
+    "slug": "sd概念676",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0677",
@@ -14214,7 +14933,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念677\n\nSD概念",
-    "slug": "sd概念677"
+    "slug": "sd概念677",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0678",
@@ -14235,7 +14955,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念678\n\nSD概念",
-    "slug": "sd概念678"
+    "slug": "sd概念678",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0679",
@@ -14256,7 +14977,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念679\n\nSD概念",
-    "slug": "sd概念679"
+    "slug": "sd概念679",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0680",
@@ -14277,7 +14999,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念680\n\nSD概念",
-    "slug": "sd概念680"
+    "slug": "sd概念680",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0681",
@@ -14298,7 +15021,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念681\n\nSD概念",
-    "slug": "sd概念681"
+    "slug": "sd概念681",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0682",
@@ -14319,7 +15043,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念682\n\nSD概念",
-    "slug": "sd概念682"
+    "slug": "sd概念682",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0683",
@@ -14340,7 +15065,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念683\n\nSD概念",
-    "slug": "sd概念683"
+    "slug": "sd概念683",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0684",
@@ -14361,7 +15087,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念684\n\nSD概念",
-    "slug": "sd概念684"
+    "slug": "sd概念684",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0685",
@@ -14382,7 +15109,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念685\n\nSD概念",
-    "slug": "sd概念685"
+    "slug": "sd概念685",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0686",
@@ -14403,7 +15131,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念686\n\nSD概念",
-    "slug": "sd概念686"
+    "slug": "sd概念686",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0687",
@@ -14424,7 +15153,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念687\n\nSD概念",
-    "slug": "sd概念687"
+    "slug": "sd概念687",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0688",
@@ -14445,7 +15175,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念688\n\nSD概念",
-    "slug": "sd概念688"
+    "slug": "sd概念688",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0689",
@@ -14466,7 +15197,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念689\n\nSD概念",
-    "slug": "sd概念689"
+    "slug": "sd概念689",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0690",
@@ -14487,7 +15219,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念690\n\nSD概念",
-    "slug": "sd概念690"
+    "slug": "sd概念690",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0691",
@@ -14508,7 +15241,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念691\n\nSD概念",
-    "slug": "sd概念691"
+    "slug": "sd概念691",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0692",
@@ -14529,7 +15263,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念692\n\nSD概念",
-    "slug": "sd概念692"
+    "slug": "sd概念692",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0693",
@@ -14550,7 +15285,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念693\n\nSD概念",
-    "slug": "sd概念693"
+    "slug": "sd概念693",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0694",
@@ -14571,7 +15307,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念694\n\nSD概念",
-    "slug": "sd概念694"
+    "slug": "sd概念694",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0695",
@@ -14592,7 +15329,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念695\n\nSD概念",
-    "slug": "sd概念695"
+    "slug": "sd概念695",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0696",
@@ -14613,7 +15351,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念696\n\nSD概念",
-    "slug": "sd概念696"
+    "slug": "sd概念696",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0697",
@@ -14634,7 +15373,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念697\n\nSD概念",
-    "slug": "sd概念697"
+    "slug": "sd概念697",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0698",
@@ -14655,7 +15395,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念698\n\nSD概念",
-    "slug": "sd概念698"
+    "slug": "sd概念698",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0699",
@@ -14676,7 +15417,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念699\n\nSD概念",
-    "slug": "sd概念699"
+    "slug": "sd概念699",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0700",
@@ -14697,7 +15439,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念700\n\nSD概念",
-    "slug": "sd概念700"
+    "slug": "sd概念700",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0701",
@@ -14718,7 +15461,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念701\n\nSD概念",
-    "slug": "sd概念701"
+    "slug": "sd概念701",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0702",
@@ -14739,7 +15483,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念702\n\nSD概念",
-    "slug": "sd概念702"
+    "slug": "sd概念702",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0703",
@@ -14760,7 +15505,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念703\n\nSD概念",
-    "slug": "sd概念703"
+    "slug": "sd概念703",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0704",
@@ -14781,7 +15527,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念704\n\nSD概念",
-    "slug": "sd概念704"
+    "slug": "sd概念704",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0705",
@@ -14802,7 +15549,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念705\n\nSD概念",
-    "slug": "sd概念705"
+    "slug": "sd概念705",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0706",
@@ -14823,7 +15571,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念706\n\nSD概念",
-    "slug": "sd概念706"
+    "slug": "sd概念706",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0707",
@@ -14844,7 +15593,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念707\n\nSD概念",
-    "slug": "sd概念707"
+    "slug": "sd概念707",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0708",
@@ -14865,7 +15615,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念708\n\nSD概念",
-    "slug": "sd概念708"
+    "slug": "sd概念708",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0709",
@@ -14886,7 +15637,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念709\n\nSD概念",
-    "slug": "sd概念709"
+    "slug": "sd概念709",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0710",
@@ -14907,7 +15659,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念710\n\nSD概念",
-    "slug": "sd概念710"
+    "slug": "sd概念710",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0711",
@@ -14928,7 +15681,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念711\n\nSD概念",
-    "slug": "sd概念711"
+    "slug": "sd概念711",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0712",
@@ -14949,7 +15703,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念712\n\nSD概念",
-    "slug": "sd概念712"
+    "slug": "sd概念712",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0713",
@@ -14970,7 +15725,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念713\n\nSD概念",
-    "slug": "sd概念713"
+    "slug": "sd概念713",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0714",
@@ -14991,7 +15747,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念714\n\nSD概念",
-    "slug": "sd概念714"
+    "slug": "sd概念714",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0715",
@@ -15012,7 +15769,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念715\n\nSD概念",
-    "slug": "sd概念715"
+    "slug": "sd概念715",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0716",
@@ -15033,7 +15791,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念716\n\nSD概念",
-    "slug": "sd概念716"
+    "slug": "sd概念716",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0717",
@@ -15054,7 +15813,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念717\n\nSD概念",
-    "slug": "sd概念717"
+    "slug": "sd概念717",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0718",
@@ -15075,7 +15835,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念718\n\nSD概念",
-    "slug": "sd概念718"
+    "slug": "sd概念718",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0719",
@@ -15096,7 +15857,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念719\n\nSD概念",
-    "slug": "sd概念719"
+    "slug": "sd概念719",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0720",
@@ -15117,7 +15879,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念720\n\nSD概念",
-    "slug": "sd概念720"
+    "slug": "sd概念720",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0721",
@@ -15138,7 +15901,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念721\n\nSD概念",
-    "slug": "sd概念721"
+    "slug": "sd概念721",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0722",
@@ -15159,7 +15923,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念722\n\nSD概念",
-    "slug": "sd概念722"
+    "slug": "sd概念722",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0723",
@@ -15180,7 +15945,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念723\n\nSD概念",
-    "slug": "sd概念723"
+    "slug": "sd概念723",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0724",
@@ -15201,7 +15967,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念724\n\nSD概念",
-    "slug": "sd概念724"
+    "slug": "sd概念724",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0725",
@@ -15222,7 +15989,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念725\n\nSD概念",
-    "slug": "sd概念725"
+    "slug": "sd概念725",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0726",
@@ -15243,7 +16011,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念726\n\nSD概念",
-    "slug": "sd概念726"
+    "slug": "sd概念726",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0727",
@@ -15264,7 +16033,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念727\n\nSD概念",
-    "slug": "sd概念727"
+    "slug": "sd概念727",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0728",
@@ -15285,7 +16055,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念728\n\nSD概念",
-    "slug": "sd概念728"
+    "slug": "sd概念728",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0729",
@@ -15306,7 +16077,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念729\n\nSD概念",
-    "slug": "sd概念729"
+    "slug": "sd概念729",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0730",
@@ -15327,7 +16099,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念730\n\nSD概念",
-    "slug": "sd概念730"
+    "slug": "sd概念730",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0731",
@@ -15348,7 +16121,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念731\n\nSD概念",
-    "slug": "sd概念731"
+    "slug": "sd概念731",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0732",
@@ -15369,7 +16143,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念732\n\nSD概念",
-    "slug": "sd概念732"
+    "slug": "sd概念732",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0733",
@@ -15390,7 +16165,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念733\n\nSD概念",
-    "slug": "sd概念733"
+    "slug": "sd概念733",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0734",
@@ -15411,7 +16187,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念734\n\nSD概念",
-    "slug": "sd概念734"
+    "slug": "sd概念734",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0735",
@@ -15432,7 +16209,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD概念735\n\nSD概念",
-    "slug": "sd概念735"
+    "slug": "sd概念735",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0736",
@@ -15453,7 +16231,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深736\n\nSD深入",
-    "slug": "sd深736"
+    "slug": "sd深736",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0737",
@@ -15474,7 +16253,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深737\n\nSD深入",
-    "slug": "sd深737"
+    "slug": "sd深737",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0738",
@@ -15495,7 +16275,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深738\n\nSD深入",
-    "slug": "sd深738"
+    "slug": "sd深738",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0739",
@@ -15516,7 +16297,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深739\n\nSD深入",
-    "slug": "sd深739"
+    "slug": "sd深739",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0740",
@@ -15537,7 +16319,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深740\n\nSD深入",
-    "slug": "sd深740"
+    "slug": "sd深740",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0741",
@@ -15558,7 +16341,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深741\n\nSD深入",
-    "slug": "sd深741"
+    "slug": "sd深741",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0742",
@@ -15579,7 +16363,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深742\n\nSD深入",
-    "slug": "sd深742"
+    "slug": "sd深742",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0743",
@@ -15600,7 +16385,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深743\n\nSD深入",
-    "slug": "sd深743"
+    "slug": "sd深743",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0744",
@@ -15621,7 +16407,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深744\n\nSD深入",
-    "slug": "sd深744"
+    "slug": "sd深744",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0745",
@@ -15642,7 +16429,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深745\n\nSD深入",
-    "slug": "sd深745"
+    "slug": "sd深745",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0746",
@@ -15663,7 +16451,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深746\n\nSD深入",
-    "slug": "sd深746"
+    "slug": "sd深746",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0747",
@@ -15684,7 +16473,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深747\n\nSD深入",
-    "slug": "sd深747"
+    "slug": "sd深747",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0748",
@@ -15705,7 +16495,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深748\n\nSD深入",
-    "slug": "sd深748"
+    "slug": "sd深748",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0749",
@@ -15726,7 +16517,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深749\n\nSD深入",
-    "slug": "sd深749"
+    "slug": "sd深749",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0750",
@@ -15747,7 +16539,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深750\n\nSD深入",
-    "slug": "sd深750"
+    "slug": "sd深750",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0751",
@@ -15768,7 +16561,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深751\n\nSD深入",
-    "slug": "sd深751"
+    "slug": "sd深751",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0752",
@@ -15789,7 +16583,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深752\n\nSD深入",
-    "slug": "sd深752"
+    "slug": "sd深752",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0753",
@@ -15810,7 +16605,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深753\n\nSD深入",
-    "slug": "sd深753"
+    "slug": "sd深753",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0754",
@@ -15831,7 +16627,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深754\n\nSD深入",
-    "slug": "sd深754"
+    "slug": "sd深754",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0755",
@@ -15852,7 +16649,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深755\n\nSD深入",
-    "slug": "sd深755"
+    "slug": "sd深755",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0756",
@@ -15873,7 +16671,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深756\n\nSD深入",
-    "slug": "sd深756"
+    "slug": "sd深756",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0757",
@@ -15894,7 +16693,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深757\n\nSD深入",
-    "slug": "sd深757"
+    "slug": "sd深757",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0758",
@@ -15915,7 +16715,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深758\n\nSD深入",
-    "slug": "sd深758"
+    "slug": "sd深758",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0759",
@@ -15936,7 +16737,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深759\n\nSD深入",
-    "slug": "sd深759"
+    "slug": "sd深759",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0760",
@@ -15957,7 +16759,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深760\n\nSD深入",
-    "slug": "sd深760"
+    "slug": "sd深760",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0761",
@@ -15978,7 +16781,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深761\n\nSD深入",
-    "slug": "sd深761"
+    "slug": "sd深761",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0762",
@@ -15999,7 +16803,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深762\n\nSD深入",
-    "slug": "sd深762"
+    "slug": "sd深762",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0763",
@@ -16020,7 +16825,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深763\n\nSD深入",
-    "slug": "sd深763"
+    "slug": "sd深763",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0764",
@@ -16041,7 +16847,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深764\n\nSD深入",
-    "slug": "sd深764"
+    "slug": "sd深764",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0765",
@@ -16062,7 +16869,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深765\n\nSD深入",
-    "slug": "sd深765"
+    "slug": "sd深765",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0766",
@@ -16083,7 +16891,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深766\n\nSD深入",
-    "slug": "sd深766"
+    "slug": "sd深766",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0767",
@@ -16104,7 +16913,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深767\n\nSD深入",
-    "slug": "sd深767"
+    "slug": "sd深767",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0768",
@@ -16125,7 +16935,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深768\n\nSD深入",
-    "slug": "sd深768"
+    "slug": "sd深768",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0769",
@@ -16146,7 +16957,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深769\n\nSD深入",
-    "slug": "sd深769"
+    "slug": "sd深769",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0770",
@@ -16167,7 +16979,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深770\n\nSD深入",
-    "slug": "sd深770"
+    "slug": "sd深770",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0771",
@@ -16188,7 +17001,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深771\n\nSD深入",
-    "slug": "sd深771"
+    "slug": "sd深771",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0772",
@@ -16209,7 +17023,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深772\n\nSD深入",
-    "slug": "sd深772"
+    "slug": "sd深772",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0773",
@@ -16230,7 +17045,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深773\n\nSD深入",
-    "slug": "sd深773"
+    "slug": "sd深773",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0774",
@@ -16251,7 +17067,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深774\n\nSD深入",
-    "slug": "sd深774"
+    "slug": "sd深774",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0775",
@@ -16272,7 +17089,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深775\n\nSD深入",
-    "slug": "sd深775"
+    "slug": "sd深775",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0776",
@@ -16293,7 +17111,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深776\n\nSD深入",
-    "slug": "sd深776"
+    "slug": "sd深776",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0777",
@@ -16314,7 +17133,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深777\n\nSD深入",
-    "slug": "sd深777"
+    "slug": "sd深777",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0778",
@@ -16335,7 +17155,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深778\n\nSD深入",
-    "slug": "sd深778"
+    "slug": "sd深778",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0779",
@@ -16356,7 +17177,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深779\n\nSD深入",
-    "slug": "sd深779"
+    "slug": "sd深779",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0780",
@@ -16377,7 +17199,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深780\n\nSD深入",
-    "slug": "sd深780"
+    "slug": "sd深780",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0781",
@@ -16398,7 +17221,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深781\n\nSD深入",
-    "slug": "sd深781"
+    "slug": "sd深781",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0782",
@@ -16419,7 +17243,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深782\n\nSD深入",
-    "slug": "sd深782"
+    "slug": "sd深782",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0783",
@@ -16440,7 +17265,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深783\n\nSD深入",
-    "slug": "sd深783"
+    "slug": "sd深783",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0784",
@@ -16461,7 +17287,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深784\n\nSD深入",
-    "slug": "sd深784"
+    "slug": "sd深784",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0785",
@@ -16482,7 +17309,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深785\n\nSD深入",
-    "slug": "sd深785"
+    "slug": "sd深785",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0786",
@@ -16503,7 +17331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深786\n\nSD深入",
-    "slug": "sd深786"
+    "slug": "sd深786",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0787",
@@ -16524,7 +17353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深787\n\nSD深入",
-    "slug": "sd深787"
+    "slug": "sd深787",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0788",
@@ -16545,7 +17375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深788\n\nSD深入",
-    "slug": "sd深788"
+    "slug": "sd深788",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0789",
@@ -16566,7 +17397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深789\n\nSD深入",
-    "slug": "sd深789"
+    "slug": "sd深789",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0790",
@@ -16587,7 +17419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深790\n\nSD深入",
-    "slug": "sd深790"
+    "slug": "sd深790",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0791",
@@ -16608,7 +17441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深791\n\nSD深入",
-    "slug": "sd深791"
+    "slug": "sd深791",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0792",
@@ -16629,7 +17463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深792\n\nSD深入",
-    "slug": "sd深792"
+    "slug": "sd深792",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0793",
@@ -16650,7 +17485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深793\n\nSD深入",
-    "slug": "sd深793"
+    "slug": "sd深793",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0794",
@@ -16671,7 +17507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深794\n\nSD深入",
-    "slug": "sd深794"
+    "slug": "sd深794",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0795",
@@ -16692,7 +17529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深795\n\nSD深入",
-    "slug": "sd深795"
+    "slug": "sd深795",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0796",
@@ -16713,7 +17551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深796\n\nSD深入",
-    "slug": "sd深796"
+    "slug": "sd深796",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0797",
@@ -16734,7 +17573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深797\n\nSD深入",
-    "slug": "sd深797"
+    "slug": "sd深797",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0798",
@@ -16755,7 +17595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深798\n\nSD深入",
-    "slug": "sd深798"
+    "slug": "sd深798",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0799",
@@ -16776,7 +17617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深799\n\nSD深入",
-    "slug": "sd深799"
+    "slug": "sd深799",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0800",
@@ -16797,7 +17639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深800\n\nSD深入",
-    "slug": "sd深800"
+    "slug": "sd深800",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0801",
@@ -16818,7 +17661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深801\n\nSD深入",
-    "slug": "sd深801"
+    "slug": "sd深801",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0802",
@@ -16839,7 +17683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深802\n\nSD深入",
-    "slug": "sd深802"
+    "slug": "sd深802",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0803",
@@ -16860,7 +17705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深803\n\nSD深入",
-    "slug": "sd深803"
+    "slug": "sd深803",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0804",
@@ -16881,7 +17727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深804\n\nSD深入",
-    "slug": "sd深804"
+    "slug": "sd深804",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0805",
@@ -16902,7 +17749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深805\n\nSD深入",
-    "slug": "sd深805"
+    "slug": "sd深805",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0806",
@@ -16923,7 +17771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深806\n\nSD深入",
-    "slug": "sd深806"
+    "slug": "sd深806",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0807",
@@ -16944,7 +17793,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深807\n\nSD深入",
-    "slug": "sd深807"
+    "slug": "sd深807",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0808",
@@ -16965,7 +17815,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深808\n\nSD深入",
-    "slug": "sd深808"
+    "slug": "sd深808",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0809",
@@ -16986,7 +17837,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深809\n\nSD深入",
-    "slug": "sd深809"
+    "slug": "sd深809",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0810",
@@ -17007,7 +17859,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深810\n\nSD深入",
-    "slug": "sd深810"
+    "slug": "sd深810",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0811",
@@ -17028,7 +17881,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深811\n\nSD深入",
-    "slug": "sd深811"
+    "slug": "sd深811",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0812",
@@ -17049,7 +17903,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深812\n\nSD深入",
-    "slug": "sd深812"
+    "slug": "sd深812",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0813",
@@ -17070,7 +17925,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深813\n\nSD深入",
-    "slug": "sd深813"
+    "slug": "sd深813",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0814",
@@ -17091,7 +17947,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深814\n\nSD深入",
-    "slug": "sd深814"
+    "slug": "sd深814",
+    "editorialStatus": "draft"
   },
   {
     "id": "sy-kp-0815",
@@ -17112,6 +17969,7 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# SD深815\n\nSD深入",
-    "slug": "sd深815"
+    "slug": "sd深815",
+    "editorialStatus": "draft"
   }
 ]

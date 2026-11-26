@@ -2,79 +2,100 @@
   {
     "id": "mod-system-design-basic-route-1",
     "slug": "professional-path",
-    "title": "系统设计与架构基础 专业级成长路线",
-    "summary": "带您由浅入深、由原理到实战系统通关 系统设计与架构基础 核心要点。",
+    "title": "系统设计与架构师核心通关路线",
+    "summary": "从容量估算、CDN/负载均衡、分库分表与一致性哈希，到限流熔断、幂等 Outbox 与短链/Feed 流实战的完整架构路径。",
     "steps": [
       {
         "order": 1,
-        "title": "系统设计与架构基础 环境依赖搭建与运行机制",
-        "description": "学习课时: 了解平台运行依赖、环境参数配置以及本地运行引导流程。",
+        "title": "系统设计四步法与背面估算（Back-of-the-Envelope）",
+        "description": "建立定量估算能力，3 分钟算清 QPS、存储与带宽量级。",
         "courseId": "mod-system-design-basic-c-1",
         "lessonId": "mod-system-design-basic-l-1"
       },
       {
         "order": 2,
-        "title": "系统设计与架构基础 配置文件覆盖与属性解析",
-        "description": "学习课时: 学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
+        "title": "CDN、四层/七层负载均衡与无状态水平扩展",
+        "description": "理清流量入口分层与无状态横向扩容基线。",
         "courseId": "mod-system-design-basic-c-1",
         "lessonId": "mod-system-design-basic-l-2"
       },
       {
         "order": 3,
-        "title": "系统设计与架构基础 API 接口规范与数据通信",
-        "description": "学习课时: 掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
+        "title": "数据库扩展演进：读写分离、垂直拆分与水平分片",
+        "description": "掌握数据库渐进演进阶梯与分片键选型原则。",
         "courseId": "mod-system-design-basic-c-2",
         "lessonId": "mod-system-design-basic-l-3"
       },
       {
         "order": 4,
-        "title": "系统设计与架构基础 核心控制器与数据校验机制",
-        "description": "学习课时: 掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
+        "title": "一致性哈希（Consistent Hashing）与存储选型矩阵",
+        "description": "吃透虚拟节点降迁移量与多模存储选型。",
         "courseId": "mod-system-design-basic-c-2",
         "lessonId": "mod-system-design-basic-l-4"
       },
       {
         "order": 5,
-        "title": "系统设计与架构基础 缓存优化与垃圾回收调优",
-        "description": "学习课时: 定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
+        "title": "限流算法、熔断降级与过载保护",
+        "description": "对比四种限流算法与熔断器三态防雪崩机制。",
         "courseId": "mod-system-design-basic-c-3",
         "lessonId": "mod-system-design-basic-l-5"
       },
       {
         "order": 6,
-        "title": "系统设计与架构基础 可观测性日志与分布式链路监控",
-        "description": "学习课时: 配置全局日志收集管道，分析高负载服务下的运行指标波动。",
+        "title": "消息队列削峰、接口幂等性与 Transactional Outbox",
+        "description": "解决分布式重复消费与 DB+MQ 双写一致性难题。",
         "courseId": "mod-system-design-basic-c-3",
         "lessonId": "mod-system-design-basic-l-6"
+      },
+      {
+        "order": 7,
+        "title": "实战案例一：高并发短链系统（TinyURL）完整设计",
+        "description": "完整拆解 Base62、发号器与 301/302 权衡。",
+        "courseId": "mod-system-design-basic-c-4",
+        "lessonId": "mod-system-design-basic-l-7"
+      },
+      {
+        "order": 8,
+        "title": "实战案例二：亿级社交信息流（Feed 流）推拉结合架构",
+        "description": "攻克大 V 写放大难题与混合推拉归并方案。",
+        "courseId": "mod-system-design-basic-c-4",
+        "lessonId": "mod-system-design-basic-l-8"
       }
     ]
   },
   {
     "id": "mod-system-design-basic-route-2",
     "slug": "quick-start-path",
-    "title": "系统设计与架构基础 快速通关极速路线",
-    "summary": "专为快速开发或面试突击设计的速成学习路径。",
+    "title": "大厂系统设计面试 4 课冲刺路线",
+    "summary": "聚焦面试最常考的估算方法论、限流熔断与两大经典真题（短链系统、社交 Feed 流）。",
     "steps": [
       {
         "order": 1,
-        "title": "系统设计与架构基础 环境依赖搭建与运行机制",
-        "description": "学习课时: 了解平台运行依赖、环境参数配置以及本地运行引导流程。",
+        "title": "系统设计四步法与背面估算（Back-of-the-Envelope）",
+        "description": "掌握 45 分钟系统设计面试的黄金节奏。",
         "courseId": "mod-system-design-basic-c-1",
         "lessonId": "mod-system-design-basic-l-1"
       },
       {
-        "order": 3,
-        "title": "系统设计与架构基础 API 接口规范与数据通信",
-        "description": "学习课时: 掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
-        "courseId": "mod-system-design-basic-c-2",
-        "lessonId": "mod-system-design-basic-l-3"
-      },
-      {
-        "order": 5,
-        "title": "系统设计与架构基础 缓存优化与垃圾回收调优",
-        "description": "学习课时: 定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
+        "order": 2,
+        "title": "限流算法、熔断降级与过载保护",
+        "description": "高可用架构设计必答核心组件。",
         "courseId": "mod-system-design-basic-c-3",
         "lessonId": "mod-system-design-basic-l-5"
+      },
+      {
+        "order": 3,
+        "title": "实战案例一：高并发短链系统（TinyURL）完整设计",
+        "description": "最高频读多写少系统设计真题精讲。",
+        "courseId": "mod-system-design-basic-c-4",
+        "lessonId": "mod-system-design-basic-l-7"
+      },
+      {
+        "order": 4,
+        "title": "实战案例二：亿级社交信息流（Feed 流）推拉结合架构",
+        "description": "最高频写放大与热点治理系统设计真题精讲。",
+        "courseId": "mod-system-design-basic-c-4",
+        "lessonId": "mod-system-design-basic-l-8"
       }
     ]
   }

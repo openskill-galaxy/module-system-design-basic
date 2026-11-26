@@ -1,71 +1,78 @@
 [
   {
     "id": "mod-system-design-basic-c-1",
-    "title": "系统设计与架构基础 架构原理与初始化",
+    "title": "系统设计方法论与容量估算",
     "slug": "course-1",
-    "summary": "深度探索 系统设计与架构基础 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "建立需求澄清、QPS/带宽/存储量级估算、SLA 指标拆解与渐进式架构演进思维。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 64,
+    "estimatedHours": 8,
     "lessons": [
       "mod-system-design-basic-l-1",
       "mod-system-design-basic-l-2"
     ],
     "tags": [
-      "系统设计",
-      "架构设计",
-      "高并发",
-      "高可用",
-      "缓存",
-      "分库分表",
-      "限流熔断",
-      "面试"
+      "容量估算",
+      "QPS",
+      "负载均衡",
+      "CDN"
     ]
   },
   {
     "id": "mod-system-design-basic-c-2",
-    "title": "系统设计与架构基础 核心机制与开发实战",
+    "title": "数据存储扩展与分库分表",
     "slug": "course-2",
-    "summary": "掌握 系统设计与架构基础 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "掌握读写分离、一致性哈希、Sharding 分片键选型与 SQL/NoSQL/对象存储组合架构。",
     "order": 2,
-    "difficulty": "easy",
-    "estimatedHours": 64,
+    "difficulty": "medium",
+    "estimatedHours": 12,
     "lessons": [
       "mod-system-design-basic-l-3",
       "mod-system-design-basic-l-4"
     ],
     "tags": [
-      "系统设计",
-      "架构设计",
-      "高并发",
-      "高可用",
-      "缓存",
       "分库分表",
-      "限流熔断",
-      "面试"
+      "一致性哈希",
+      "读写分离",
+      "NoSQL"
     ]
   },
   {
     "id": "mod-system-design-basic-c-3",
-    "title": "系统设计与架构基础 高级优化与生产部署",
+    "title": "高可用、限流熔断与异步解耦",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "掌握令牌桶/漏桶限流、熔断降级、消息队列削峰填谷以及接口幂等性与 Outbox 可靠投递。",
     "order": 3,
-    "difficulty": "easy",
-    "estimatedHours": 64,
+    "difficulty": "medium",
+    "estimatedHours": 12,
     "lessons": [
       "mod-system-design-basic-l-5",
       "mod-system-design-basic-l-6"
     ],
     "tags": [
-      "系统设计",
-      "架构设计",
-      "高并发",
-      "高可用",
-      "缓存",
-      "分库分表",
-      "限流熔断",
-      "面试"
+      "限流",
+      "熔断降级",
+      "幂等性",
+      "消息队列"
+    ]
+  },
+  {
+    "id": "mod-system-design-basic-c-4",
+    "title": "经典大型系统端到端架构实战",
+    "slug": "course-4",
+    "summary": "拆解短链系统（TinyURL）与社交信息流（Feed 流推拉结合）两大高频架构设计完整方案。",
+    "order": 4,
+    "difficulty": "hard",
+    "estimatedHours": 12,
+    "lessons": [
+      "mod-system-design-basic-l-7",
+      "mod-system-design-basic-l-8"
+    ],
+    "tags": [
+      "短链系统",
+      "Feed流",
+      "推拉结合",
+      "系统设计面试"
     ]
   }
 ]
